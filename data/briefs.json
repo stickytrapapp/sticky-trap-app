@@ -1,7 +1,42 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-05",
+      "label": "Morning Brief",
+      "title": "Florida Sues Trulieve, Curaleaf and Four Other Marijuana Giants Over Marketing as Rand Paul and Comer Press Trump on Hemp Ban Delay Nationally; Michigan Senate Bills Would Let Bars Sell THC Drinks",
+      "top": "Nationally, Florida Attorney General James Uthmeier sued six medical marijuana companies - whose brands include Trulieve, Curaleaf, RISE (Green Thumb Industries), MÜV (Verano), Sunnyside (Cresco Labs) and Surterra Wellness - in Highlands County circuit court Dec. 2, alleging they marketed high-potency marijuana as treatment for anxiety, depression, PTSD and insomnia without credible clinical evidence and targeted young people, according to Dec. 3 reporting from the Florida Phoenix, News4Jax and others; Trulieve and an industry trade group pushed back, with the latter calling the suit \"misguided\" since the state's own Office of Medical Marijuana Use approves dispensary marketing. Separately, Sen. Rand Paul and Rep. James Comer sent President Trump a letter Dec. 4 urging him to push Senate and House leadership to pass a one-year delay of the federal hemp-derived THC ban set to take effect Dec. 11, warning the 0.4-milligram-per-container total-THC standard would eliminate most legal hemp products, including non-intoxicating CBD; Paul had warned on X Dec. 3 that \"in 8 days, Washington bans hemp.\" Fox News reported Dec. 4 that Sen. Tim Sheehy said the hemp fight could derail the year-end government funding deal needed by Dec. 11, as he and Sen. Amy Klobuchar push a revised Hemp Guardrails Act raising the legal hemp-plant THC threshold and restricting other intoxicating cannabinoids, over the objections of Sen. Ted Budd and other ban supporters. In Michigan, the Marijuana Herald reported Dec. 4 that state Sen. Kevin Hertel introduced three Senate bills Dec. 3 that would let licensed bars, restaurants and liquor stores sell beverages containing up to 10 milligrams of THC, requiring manufacturers to hold both a marijuana processor license and a brewer or microbrewer license. In psychedelics news, Law360 reported Dec. 4 that Missouri state Rep. Matthew Overcast has prefiled legislation for the 2027 session - HB 56, prefiled Dec. 1 to create provisions for ibogaine treatment, and a companion psilocybin-focused bill - continuing a push that stalled in the Senate during the 2026 session.",
+      "local": [
+        {
+          "text": "Michigan state Sen. Kevin Hertel introduced three Senate bills Dec. 3 that would create a regulatory framework letting licensed bars, restaurants and liquor stores sell beverages containing up to 10 milligrams of THC; manufacturers would need to hold both a marijuana processor license and a brewer or microbrewer license, and the bills' deference to federal potency limits means federal law would also have to change before the full 10-milligram limit could be used.",
+          "source": "The Marijuana Herald",
+          "url": "https://themarijuanaherald.com/2026/12/michigan-bills-would-allow-bars-restaurants-and-liquor-stores-to-sell-thc-infused-beverages/"
+        }
+      ],
+      "national": [
+        {
+          "text": "Florida Attorney General James Uthmeier sued six medical marijuana companies - operating under the Trulieve, Curaleaf, RISE (Green Thumb Industries), MÜV (Verano Holdings), Sunnyside (Cresco Labs) and Surterra Wellness brands - in Highlands County circuit court Dec. 2, alleging they marketed high-potency marijuana as treatment for anxiety, depression, PTSD and insomnia without credible clinical evidence and targeted young people; Trulieve said it serves only qualified patients under physician oversight as a DEA-licensed Schedule III provider, and the Medical Marijuana Business Association of Florida called the suit \"misguided,\" noting the state's own Office of Medical Marijuana Use approves dispensary marketing.",
+          "source": "Florida Phoenix",
+          "url": "https://floridaphoenix.com/2026/12/03/uthmeier-sues-marijuana-companies-in-florida-alleging-deceptive-marketing/"
+        },
+        {
+          "text": "Sen. Rand Paul and Rep. James Comer sent President Trump a letter Dec. 4 urging him to call on Senate and House leadership to quickly pass a one-year delay of the federal hemp ban set to take effect Dec. 11, warning the new 0.4-milligram-per-container total-THC standard is low enough to eliminate most legal hemp products, including non-intoxicating CBD used by veterans and others for anxiety and sleep; Paul separately sponsors the Hemp Safety Enforcement Act, which would let states opt out of the ban if they set a minimum age and bar synthetic cannabinoids from shelves.",
+          "source": "Senator Rand Paul's office / The Hill",
+          "url": "https://www.paul.senate.gov/senator-paul-congressman-comer-urge-president-trump-to-support-one-year-reprieve-from-hemp-ban/"
+        },
+        {
+          "text": "Sen. Tim Sheehy said the fight over hemp-derived THC products could derail the year-end government funding deal needed to avert a shutdown by the same Dec. 11 deadline the hemp ban takes effect, telling Fox News Digital \"it definitely could\"; Sheehy and Sen. Amy Klobuchar are pushing a revised Hemp Guardrails Act that would raise the legal hemp-plant THC threshold and restrict intoxicating cannabinoids other than delta-9 THC, over opposition from Sen. Ted Budd and other lawmakers who want the ban to take effect as written.",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/gas-station-weed-gummies-trigger-next-government-shutdown"
+        },
+        {
+          "text": "Missouri state Rep. Matthew Overcast has prefiled legislation for the 2027 legislative session to expand access to psychedelic compounds, including HB 56, prefiled Dec. 1 to create provisions for ibogaine treatment, and a companion psilocybin-focused measure, Law360 reported Dec. 4 under the headline \"Mo. Bills Back Psilocybin Access, Ibogaine Research\"; similar psilocybin and ibogaine proposals from Overcast passed the Missouri House in 2026 but stalled in the Senate.",
+          "source": "Law360 / LegiScan",
+          "url": "https://legiscan.com/MO/bill/HB56/2027"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "label": "Morning Brief",
