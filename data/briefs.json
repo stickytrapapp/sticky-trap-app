@@ -1,7 +1,37 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-06",
+      "label": "Morning Brief",
+      "title": "Hemp Industry Enlists Benghazi Veteran to Press Trump on Dec. 11 Ban as Ohio Cannabis Group Urges DEA Application Withdrawals Nationally; Michigan Attorneys See Little Hope for Broad Hemp Relief",
+      "top": "In Michigan, MITechNews reported Dec. 5 that Dykema attorneys Lance Boldrey and John Fraser see little hope for broad congressional relief from the Dec. 11 federal hemp restrictions, telling the outlet Congress is far more likely to pass limited protections for nonintoxicating, full-spectrum CBD products than any broad fix; licensed marijuana businesses face markedly less disruption than independent hemp retailers, even as iHemp Michigan's Blain Bechtold continues to warn the restrictions as written could eliminate 80% to 95% of the state's existing CBD market. Nationally, Marijuana Moment's Dec. 4 newsletter reported that the Ohio Cannabis Coalition is advising its marijuana business members to withdraw pending federal DEA registration applications, with executive director David Bowling making the recommendation in a Nov. 30 email that cites uncertainty over how DEA's post-rescheduling registration requirements apply to Ohio's combined medical and adult-use market. Separately, Wisevoter reported Dec. 6 that Benghazi veteran Mark \"Oz\" Geist, the hemp wellness brand oHHo and other hemp industry figures are publicly pressing President Trump to halt the federal hemp product ban before its Dec. 11 effective date, with the U.S. Hemp Roundtable estimating the ban threatens more than 300,000 jobs in a $28 billion industry as that deadline continues to run alongside the year-end government funding fight. In psychedelics news, STAT News reported Dec. 4 that two more psychedelics drugmakers are reported to have quietly filed their own FDA submissions alongside Compass Pathways' pending COMP360 psilocybin application, even as unresolved questions remain about insurance coverage and the clinical infrastructure needed to actually deliver psychedelic-assisted therapy at scale.",
+      "local": [
+        {
+          "text": "Michigan hemp businesses face the Dec. 11 federal deadline with little hope for broad congressional relief, Dykema attorneys Lance Boldrey and John Fraser told MITechNews; the two outlined scenarios ranging from no congressional action to limited protections for nonintoxicating, full-spectrum CBD products, and said licensed marijuana businesses face far less disruption than independent hemp retailers operating outside Michigan's regulated marijuana market, even as iHemp Michigan's Blain Bechtold maintains the restrictions as written could eliminate 80% to 95% of the state's existing CBD market.",
+          "source": "MITechNews",
+          "url": "https://mitechnews.com/news/marijuana-business/michigan-hemp-businesses-face-dec-11-deadline-as-attorneys-see-little-hope-for-broad-congressional-relief/"
+        }
+      ],
+      "national": [
+        {
+          "text": "The Ohio Cannabis Coalition is advising its marijuana business members to withdraw pending federal DEA registration applications, Marijuana Moment reported in its Dec. 4 newsletter; executive director David Bowling made the recommendation in a Nov. 30 email citing uncertainty over how DEA's post-rescheduling registration requirements apply to Ohio's combined medical and adult-use market, arguing it's the safer course until federal treatment of adult-use marijuana and dual-use markets is clearer.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/cannabis-companies-should-withdraw-dea-applications-industry-group-says-newsletter-december-4-2026/"
+        },
+        {
+          "text": "Benghazi veteran Mark \"Oz\" Geist, the hemp wellness brand oHHo and other hemp industry figures are publicly pressing President Trump to halt the federal hemp product ban before it takes effect Dec. 11, Wisevoter reported Dec. 6; the U.S. Hemp Roundtable estimates the ban threatens more than 300,000 jobs in a $28 billion industry, and the push comes as the Dec. 11 hemp deadline continues to run alongside the deadline for a year-end government funding bill.",
+          "source": "Wisevoter",
+          "url": "https://wisevoter.com/world/us/2026/12/06/hemp-industry-urges-trump-halt-federal-ban"
+        },
+        {
+          "text": "With Compass Pathways' completed New Drug Application for its synthetic psilocybin drug COMP360 still pending at the FDA, STAT News reported Dec. 4 that two other psychedelics drugmakers are reported to have quietly filed their own FDA submissions, and that a potential approval would leave unresolved questions about insurance coverage and the clinical infrastructure needed to actually deliver psychedelic-assisted therapy at scale.",
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "label": "Morning Brief",
