@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-07",
+      "label": "Morning Brief",
+      "title": "Hemp Ban's Dec. 11 Deadline Days Away as Lawmakers Scramble and THC Drinks Face Removal From Liquor Stores Nationally; No Fresh Michigan Cannabis News Confirmed This Week",
+      "top": "Nationally, with the federal hemp-derived THC ban's Dec. 11 effective date now days away and tied to the same deadline as a potential lapse in government funding, Marijuana Moment's Dec. 7 newsletter reported that lawmakers are scrambling this week to reach a deal, with no agreement yet reached between Senate Republicans who want the ban to take effect as written and those pushing a regulatory alternative or a delay. Spotlight Delaware reported Dec. 7 that the ban, which caps total THC at 0.4 milligrams per container, remains on track to pull THC-infused drinks from liquor-store shelves nationwide unless Congress acts in the coming days. Separately, Gokhshtein News reported Dec. 5 that the hemp fight continues to threaten the broader year-end government funding deal, with Sens. Tom Cotton, Ted Budd and Pete Ricketts pushing to let the ban take effect as scheduled over objections from Sens. Tim Sheehy and Amy Klobuchar, who are pressing a regulatory alternative, as Sens. Rand Paul and Rep. James Comer continue pressing President Trump for a one-year delay. No Michigan-specific cannabis story could be confirmed as published within the last 72 hours today, so no local item is included in this edition; the most recent confirmed Michigan developments remain the ones covered in prior editions.",
+      "local": [],
+      "national": [
+        {
+          "text": "Lawmakers are scrambling this week to reach a deal before the federal hemp-derived THC ban's Dec. 11 effective date, Marijuana Moment reported in its Dec. 7 newsletter; with the ban tied to the same deadline as a potential lapse in government funding, no agreement had been reached as of Dec. 7 between Senate Republicans who want the ban to take effect as written and those pushing a regulatory alternative or a delay.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/lawmakers-scramble-as-hemp-ban-deadline-approaches-this-week-newsletter-december-7-2026"
+        },
+        {
+          "text": "The federal hemp ban is on track to take effect in days, pulling THC-infused drinks off liquor-store shelves nationwide, Spotlight Delaware reported Dec. 7; the rule caps total THC at 0.4 milligrams per container unless Congress passes a delay or a regulatory fix before Dec. 11, the same day current government funding is set to expire.",
+          "source": "Spotlight Delaware",
+          "url": "https://spotlightdelaware.org/2026/12/07/federal-hemp-ban-set-to-take-effect-in-days-removing-thc-drinks-from-liquor-stores/"
+        },
+        {
+          "text": "The fight over the Dec. 11 hemp-derived THC ban continues to threaten the year-end government funding deal, Gokhshtein News reported Dec. 5; Sens. Tom Cotton, Ted Budd and Pete Ricketts are pushing to let the ban take effect as scheduled over objections from Sens. Tim Sheehy and Amy Klobuchar, who are pressing a regulatory alternative, as Sens. Rand Paul and Rep. James Comer continue pressing President Trump for a one-year delay.",
+          "source": "Gokhshtein News",
+          "url": "https://gokhshtein.com/news/2026-12-05-hemp-thc-battle-threatens-to-stall-government-funding"
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "label": "Morning Brief",
