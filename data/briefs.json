@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-09",
+      "label": "Morning Brief",
+      "title": "House Funding Bill Skips Hemp Fix as DEA Medical Marijuana Stay Lifts and Farm Bill Hemp Deal Emerges Nationally; Michigan's 24% Pot Tax Running $210 Million Short of Road-Funding Target",
+      "top": "Nationally, with the federal hemp-derived THC ban's Dec. 11 effective date now two days away, House Republicans released a stopgap government funding bill this week that contains no provision to delay or alter the ban, Marijuana Moment reported, leaving any reprieve up to the Senate, which was scheduled to hold a procedural vote on its own funding measure Monday, Dec. 8, Wisevoter reported Dec. 7; the White House has told senators it won't seek another delay, and the House would also have to agree to any Senate changes before Thursday's shutdown deadline. Separately, House and Senate Agriculture Committee leaders released negotiated text for the 2026 Farm Bill on Dec. 6 that includes a new total-THC hemp definition and a one-year grace period limiting penalties for negligent, low-level violations, Cannabis Business Times reported. In cannabis litigation, the D.C. Circuit dissolved its Nov. 25 administrative stay and denied emergency motions from medical marijuana businesses challenging DEA's Oct. 30 supply-chain guidance, putting the restrictions back into effect, The Marijuana Herald reported Dec. 8, with the court writing that granting a stay \"would encourage transactions in which at least one party is violating federal law.\" In psychedelics news, ibogaine drugmaker Optimi Health announced Dec. 7 that it completed production of ibogaine capsules and launched a new drug-development program, OPTI-301, to support planned U.S. clinical trials. In Michigan, Crain's Detroit Business reported that the state's 24% wholesale marijuana tax has brought in only about $105 million against a roughly $315 million, nine-month projection for road funding - a shortfall of about $210 million - according to a Dec. 7 roundup from The 'Gander, intensifying pressure on lawmakers weighing bills to repeal or suspend the tax.",
+      "local": [
+        {
+          "text": "Michigan's 24% wholesale marijuana tax has brought in only about $105 million against a roughly $315 million, nine-month projection for road funding - a shortfall of about $210 million - Crain's Detroit Business reported, per a Dec. 7 roundup of Michigan cannabis news from The 'Gander; the tax, which took effect Jan. 1 and is earmarked for road repairs, remains the subject of ongoing industry litigation and repeal bills in the Legislature that have stalled for months.",
+          "source": "Crain's Detroit Business / The 'Gander",
+          "url": "https://gandernewsroom.com/news/cannabis/cannabis-news-michigan-120726/"
+        }
+      ],
+      "national": [
+        {
+          "text": "House Republicans released a stopgap government funding bill this week with no provision to delay or alter the federal hemp-derived THC ban set to take effect Dec. 11, Marijuana Moment reported, leaving the industry's fate to the Senate; the House measure would otherwise fund most federal agencies through March 19, 2027.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/house-funding-bill-would-not-delay-this-weeks-hemp-thc-product-ban-leaving-industrys-fate-to-senate/"
+        },
+        {
+          "text": "The U.S. Senate was scheduled to hold a procedural vote Monday, Dec. 8, on its own stopgap funding legislation, which could still carry a hemp-ban delay or the bipartisan Hemp Guardrails Act, Wisevoter reported Dec. 7; the White House has told senators it won't seek another delay, and the House would also have to agree to any Senate-added hemp language before the shutdown deadline.",
+          "source": "Wisevoter",
+          "url": "https://wisevoter.com/world/us/2026/12/07/senate-monday-vote-stopgap-funding-hemp"
+        },
+        {
+          "text": "House and Senate Agriculture Committee leaders released negotiated text for the 2026 Farm Bill on Dec. 6 that includes a new total-THC hemp definition and a one-year grace period limiting penalties for negligent, low-level violations, Cannabis Business Times reported, with much of the hemp language drawn from the House's draft legislation filed by Chairman Glenn Thompson in February.",
+          "source": "Cannabis Business Times",
+          "url": "https://www.cannabisbusinesstimes.com/hemp/news/16580485/negotiated-farm-bill-deal-includes-total-thc-hemp-definition-1-grace-limit-on-negligent-violations"
+        },
+        {
+          "text": "The D.C. Circuit dissolved its Nov. 25 administrative stay and denied emergency motions from medical marijuana businesses challenging DEA's Oct. 30 supply-chain guidance, putting the restrictions back into effect, The Marijuana Herald reported Dec. 8; the court wrote that granting a stay \"would encourage transactions in which at least one party is violating federal law,\" and further filings are expected later this month with oral arguments set for 2027.",
+          "source": "The Marijuana Herald",
+          "url": "https://themarijuanaherald.com/2026/12/federal-appeals-court-lifts-stay-on-deas-medical-marijuana-restrictions-denies-emergency-motions-from-marijuana-businesses/"
+        },
+        {
+          "text": "Ibogaine drugmaker Optimi Health announced Dec. 7 that it completed production of ibogaine capsules and launched a new drug-development program, OPTI-301, to support planned U.S. clinical trials of the psychedelic compound.",
+          "source": "GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416216/0/en/optimi-health-completes-production-of-ibogaine-capsules-and-launches-ibogaine-drug-development-program-opti-301.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "label": "Morning Brief",
