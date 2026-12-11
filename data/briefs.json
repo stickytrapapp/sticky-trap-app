@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-11",
+      "label": "Morning Brief",
+      "title": "Federal Hemp-THC Ban Takes Effect Nationally After Congress Fails to Act and Judge Rejects Industry's Last-Ditch Bid; Michigan CBD Shops Brace for Losses as Regulators Cite Dispensaries Over Tracking Violations",
+      "top": "Nationally, the federal ban on most hemp-derived THC products officially took effect today, Dec. 11, after the House passed a stopgap funding bill Wednesday with no hemp provision, the Senate adjourned Thursday without acting on a delay, and a federal judge rejected industry plaintiffs' emergency bid to block enforcement, Marijuana Moment and the Associated Press (via Click2Houston and ABC7) reported; the rule caps hemp products at 0.4 milligrams of total THC per container, effectively outlawing most intoxicating gummies, drinks and vapes sold under the 2018 Farm Bill's loophole. Forbes reported Dec. 11 that last-minute lobbying by President Trump and podcaster Joe Rogan, who had pushed GOP leaders to swap the ban for a regulatory framework, went nowhere, with one North Carolina hemp manufacturer, Bluestar Operations, telling reporters it expects to lose roughly $60 million in annual revenue. A Stateline/AP explainer published Dec. 8 and syndicated widely (Idaho Capital Sun, Louisiana Illuminator, Michigan Advance, Penn Capital-Star) detailed the ban's mechanics and penalties as the roughly $28 billion hemp industry, which trade groups say supports some 300,000 jobs, absorbed the shock. In Michigan, a Mount Clemens CBD retailer told WXYZ-TV it expects tens of thousands of dollars in losses because nearly its entire inventory is full-spectrum product that would become illegal under the new 0.4-mg standard, as Dykema cannabis attorney John Fraser said the federal changes are aimed partly at closing the 2018 Farm Bill's loopholes; separately, Michigan's Cannabis Regulatory Agency released a Dec. 9 disciplinary action report citing multiple High Profile Cannabis Shop locations in Kalamazoo, Webberville and Millington, along with a Quantum Crest location in New Buffalo, for Metrc seed-to-sale tracking and other operational violations.",
+      "local": [
+        {
+          "text": "A Mount Clemens CBD shop owner told WXYZ-TV he expects to lose tens of thousands of dollars in inventory because his products are full-spectrum CBD, which he said would be rendered illegal by the federal hemp-derived THC ban's new 0.4-milligram-per-container total-THC standard taking effect today; Dykema cannabis attorney John Fraser told the station the federal changes are aimed in part at closing loopholes that emerged after Congress legalized hemp under the 2018 Farm Bill.",
+          "source": "WXYZ-TV Detroit",
+          "url": "https://www.wxyz.com/news/mount-clemens-cbd-business-fears-federal-hemp-rule-could-force-all-products-off-shelves"
+        },
+        {
+          "text": "Michigan's Cannabis Regulatory Agency released a Dec. 9 disciplinary action, denied-application and non-renewed-license report citing multiple locations of QPS Michigan Holdings LLC, doing business as High Profile Cannabis Shop, in Kalamazoo, Webberville and Millington, along with a Quantum Crest location in New Buffalo, for Metrc tracking non-compliance and other operational violations.",
+          "source": "Michigan Dept. of Licensing and Regulatory Affairs (CRA)",
+          "url": "https://www.michigan.gov/lara/news-releases/2026/12/09/press-release-cannabis-regulatory-agency-releases-disciplinary-action-report-and-denied-application"
+        }
+      ],
+      "national": [
+        {
+          "text": "The federal ban on most hemp-derived THC products took effect nationwide today, Dec. 11, after the House passed a stopgap funding bill Wednesday without any hemp provision, the Senate adjourned Thursday without acting to delay the rule, and a federal judge rejected industry plaintiffs' emergency request to block enforcement; the rule caps hemp products at 0.4 milligrams of total THC per container, outlawing most intoxicating gummies, beverages and vapes sold under the 2018 Farm Bill's hemp loophole.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/federal-hemp-thc-ban-takes-effect-after-congress-fails-to-act-and-judge-rejects-industrys-last-minute-bid-to-block-it/"
+        },
+        {
+          "text": "Last-minute lobbying by President Trump and podcaster Joe Rogan, who had pushed congressional GOP leaders to replace the hemp ban with a regulatory framework rather than an outright prohibition, failed to change the outcome, Forbes reported Dec. 11; North Carolina hemp manufacturer Bluestar Operations said it expects to lose roughly $60 million in annual revenue because of the ban.",
+          "source": "Forbes",
+          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/11/hemp-ban-takes-effect-despite-trump-and-joe-rogans-reported-lobbying/"
+        },
+        {
+          "text": "A Stateline/Associated Press explainer published Dec. 8 and syndicated by outlets including Idaho Capital Sun, Louisiana Illuminator, Michigan Advance and Penn Capital-Star detailed what the federal hemp-THC ban means for consumers: the new 0.4-milligram-per-container total-THC cap, the products it affects, and the roughly $28 billion industry and estimated 300,000 jobs trade groups say are at risk.",
+          "source": "Stateline / Associated Press",
+          "url": "https://stateline.org/2026/12/08/what-to-know-about-a-looming-federal-ban-on-hemp-products/"
+        },
+        {
+          "text": "Proxy advisory firms ISS and Glass Lewis both recommended Aurora Cannabis shareholders vote in favor of Organigram Global's roughly C$561 million friendly acquisition of Aurora ahead of the companies' Dec. 23 shareholder votes, citing the cash-election premium and potential synergies from combining the two Canadian producers; the deal remains on track to close in January 2027.",
+          "source": "Business of Cannabis",
+          "url": "https://businessofcannabis.com/cannabis-news-today-friday-11-december-2026-federal-hemp-thc-ban-takes-effect-as/"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "label": "Morning Brief",
