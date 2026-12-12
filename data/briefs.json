@@ -1,7 +1,57 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-12",
+      "label": "Morning Brief",
+      "title": "Hemp Ban's Aftermath Splits Michigan Dispensaries From Convenience Stores as DoorDash Drops Hemp Deliveries Nationally; CRA Launches Disciplinary-Action Hub",
+      "top": "In Michigan, local coverage of the federal hemp-derived THC ban's Dec. 11 effective date clarified that licensed marijuana dispensaries are not covered by the ban and can keep selling THC-infused products under the state's separate Cannabis Regulatory Agency licensing system, even as hemp-derived products disappeared from convenience stores and gas stations that had sold them outside that system, Fox 2 Detroit and wtvbam.com reported; Fox 2 Detroit noted that products resembling what's sold in licensed dispensaries could still turn up without the same testing and labeling requirements once sold as unlicensed hemp. Separately, Michigan's Cannabis Regulatory Agency announced Dec. 10 that it launched a new centralized webpage consolidating its Disciplinary Action Reports, Denied Application and Non-Renewed License Reports, and its Marijuana Industry Exclusion List in one place, with records compiled back to spring 2022. Nationally, with no congressional delay or regulatory fix enacted before the hemp ban's Dec. 11 start, NORML's Dec. 10 bulletin detailed the ban taking hold \"absent congressional action,\" as Axios reported Dec. 10 that hemp-derived gummies and drinks were disappearing from metro Atlanta store shelves while industry advocates hoped the incoming Democratic-controlled Congress would replace the ban with regulation; Lex18 reported Dec. 11 that hemp industry figures called the ban \"devastating\" as hope dimmed for any last-minute deal. Marijuana Moment reported that DoorDash confirmed around Dec. 9 it would stop allowing hemp-derived product deliveries through its platform because of the federal ban. In cannabis business news, Planet 13 Holdings stockholders were scheduled to vote Dec. 10 on the proposed all-stock merger under which Vireo Growth would acquire the Las Vegas-based cannabis retailer, a deal Planet 13's board has unanimously recommended.",
+      "local": [
+        {
+          "text": "Fox 2 Detroit reported that Michigan's licensed marijuana dispensaries are not covered by the federal hemp-derived THC ban that took effect Dec. 11 and can keep selling THC-infused products under the state's separate Cannabis Regulatory Agency licensing system, even though the same compounds disappeared from convenience stores and gas stations that had sold unlicensed hemp products; the station noted some products sold in dispensaries could resemble what's found in licensed stores but without the same testing and labeling requirements.",
+          "source": "Fox 2 Detroit",
+          "url": "https://www.fox2detroit.com/news/nationwide-hemp-ban-dispensaries-affect-still-buy-michigan"
+        },
+        {
+          "text": "wtvbam.com reported Dec. 11 that the federal hemp-derived THC ban took effect that day, \"reshaping Michigan's market\" by cutting off hemp retailers that had operated outside the state's regulated marijuana system, even as Michigan's licensed marijuana dispensaries continue operating under the state's separate Cannabis Regulatory Agency licensing track unaffected by the federal rule.",
+          "source": "WTVB AM 1590",
+          "url": "https://wtvbam.com/2026/12/11/1010373/"
+        },
+        {
+          "text": "Michigan's Cannabis Regulatory Agency announced Dec. 10 that it launched a new centralized webpage consolidating its Disciplinary Action Reports, Denied Application and Non-Renewed License Reports, and its Marijuana Industry Exclusion List in one location, with records compiled dating back to spring 2022, giving the public a single place to review regulatory and licensing actions together.",
+          "source": "Michigan Dept. of Licensing and Regulatory Affairs (CRA)",
+          "url": "https://www.michigan.gov/lara/news-releases/2026/12/10/press-release-cannabis-regulatory-agency-launches-centralized-hub-for-disciplinary-actions-and"
+        }
+      ],
+      "national": [
+        {
+          "text": "NORML reported Dec. 10 that the federal hemp intoxicants ban loomed \"absent congressional action,\" with no delay or regulatory alternative enacted before the rule's Dec. 11 start despite industry lobbying and last-minute appeals to lawmakers.",
+          "source": "NORML",
+          "url": "https://norml.org/news/2026/12/10/federal-hemp-intoxicants-ban-looms-absent-congressional-action/"
+        },
+        {
+          "text": "Axios reported Dec. 10 that hemp-derived THC gummies, drinks and other products were disappearing from metro Atlanta store shelves ahead of the federal ban's Dec. 11 start, with industry advocates hoping the incoming Democratic-controlled Congress will replace the ban with a regulatory framework instead.",
+          "source": "Axios Atlanta",
+          "url": "https://www.axios.com/local/atlanta/2026/12/10/atlanta-georgia-federal-hemp-thc-ban-gummies-drinks"
+        },
+        {
+          "text": "Marijuana Moment reported that DoorDash confirmed around Dec. 9 it would no longer allow hemp-derived product deliveries through its platform because of the federal hemp ban, reversing a hemp-delivery category the company had expanded into in January 2025.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/doordash-will-no-longer-allow-hemp-product-deliveries-through-its-platform-due-to-federal-ban/"
+        },
+        {
+          "text": "Lex18 reported Dec. 11 that hemp industry figures called the federal ban taking effect that day \"devastating\" as hope dimmed for any last-minute congressional deal to delay or replace it.",
+          "source": "Lex18 (Lexington, KY)",
+          "url": "https://www.lex18.com/business/hemp-industry-calls-ban-that-takes-effect-friday-devastating-as-hope-dims-for-a-last-minute-deal"
+        },
+        {
+          "text": "Planet 13 Holdings stockholders were scheduled to vote Dec. 10 on the proposed merger under which Vireo Growth would acquire the Las Vegas-based cannabis retailer in an all-stock transaction that Planet 13's board has unanimously recommended.",
+          "source": "SEC filing (Planet 13 Holdings DEFM14A)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001813452/000110465926121478/tm2621776-7_defm14a.htm"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "label": "Morning Brief",
