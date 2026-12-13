@@ -1,7 +1,36 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-13",
+      "label": "Morning Brief",
+      "title": "FinCEN Ends Automatic Bank Reporting on DEA-Registered Marijuana Businesses Nationally as Texas Vows to Keep Enforcing State Hemp Rules; New Jersey Doubles Equity Tax, Pennsylvania Revives Legalization Bid",
+      "top": "Nationally, the Treasury Department's Financial Crimes Enforcement Network issued new guidance Dec. 10 - FIN-2026-G001, paired with a companion enforcement-policy statement - pledging not to take supervisory action against banks solely for serving DEA-registered medical marijuana businesses and ending the automatic suspicious-activity-report requirement tied to those customers, a shift tied to marijuana's move to Schedule III; the guidance supersedes FinCEN's 2014 cannabis-banking framework, with the enforcement commitment running for a three-year period, ABA Banking Journal and Marijuana Moment's Dec. 11 newsletter reported. Separately, Texas's Department of State Health Services and Alcoholic Beverage Commission issued a joint notice Dec. 10 saying both agencies will keep enforcing the state's existing hemp rules regardless of the federal hemp-derived THC ban that took effect Dec. 11, Texas Public Radio reported, while cautioning the notice doesn't exempt Texas businesses from federal law or federal enforcement. In New Jersey, the Cannabis Regulatory Commission voted unanimously Dec. 10 to double the Social Equity Excise Fee cultivators pay, to $5 per ounce from $2.50, New Jersey Monitor reported, with revenue earmarked for communities harmed by marijuana prohibition; the panel stopped well short of the far higher rate it was authorized to consider. In Pennsylvania, Republican state Sen. Dan Laughlin said Dec. 10 he's reintroducing his bipartisan adult-use marijuana legalization bill with Democratic Sen. Sharif Street for the 2027 session, the Northeast Times reported, with Laughlin saying that now that Democrats control Harrisburg's governor's office and both chambers, legalization is \"more than likely to get done.\" No Michigan-specific cannabis story could be confirmed as published within the last 72 hours today, so no local item is included in this edition; the most recent confirmed Michigan developments remain the ones covered in prior editions.",
+      "local": [],
+      "national": [
+        {
+          "text": "The Treasury Department's Financial Crimes Enforcement Network issued new guidance Dec. 10 - FIN-2026-G001, paired with a companion enforcement-policy statement - pledging not to take supervisory action against banks solely for serving DEA-registered medical marijuana businesses and ending the automatic suspicious-activity-report requirement tied to those customers; the guidance supersedes FinCEN's 2014 cannabis-banking framework and reflects marijuana's move to Schedule III, with the enforcement commitment running for a three-year period.",
+          "source": "ABA Banking Journal",
+          "url": "https://bankingjournal.aba.com/2026/12/fincen-issues-cannabis-enforcement-policy-guidance/"
+        },
+        {
+          "text": "Texas's Department of State Health Services and Alcoholic Beverage Commission issued a joint notice Dec. 10 saying both agencies will keep enforcing the state's existing hemp rules regardless of the federal hemp-derived THC ban that took effect Dec. 11, Texas Public Radio reported; officials cautioned the notice doesn't exempt Texas businesses from federal law or federal enforcement, even as some retailers said they plan to keep selling products that meet state requirements.",
+          "source": "Texas Public Radio",
+          "url": "https://www.tpr.org/economy-and-labor/2026-12-11/texas-will-not-enforce-the-federal-prohibition-of-hemp-derived-thc"
+        },
+        {
+          "text": "New Jersey's Cannabis Regulatory Commission voted unanimously Dec. 10 to double the Social Equity Excise Fee that cultivators pay, to $5 per ounce from $2.50, New Jersey Monitor reported; the panel stopped well short of the far higher rates it was authorized to consider, with revenue earmarked for social equity programs and communities harmed by marijuana prohibition.",
+          "source": "New Jersey Monitor",
+          "url": "https://newjerseymonitor.com/2026/12/10/nj-panel-votes-to-double-special-marijuana-tax/"
+        },
+        {
+          "text": "Pennsylvania Republican state Sen. Dan Laughlin said Dec. 10 he's reintroducing his bipartisan adult-use marijuana legalization bill with Democratic Sen. Sharif Street for the 2027 legislative session, the Northeast Times reported; Laughlin said that with Democrats now controlling the governor's office and both General Assembly chambers, legalization is \"more than likely to get done.\"",
+          "source": "Northeast Times",
+          "url": "https://northeasttimes.com/2026/12/10/pennsylvania-recreational-marijuana-bill-laughlin-street-2027/"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "label": "Morning Brief",
