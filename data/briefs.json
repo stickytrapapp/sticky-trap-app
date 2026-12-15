@@ -1,7 +1,57 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-15",
+      "label": "Morning Brief",
+      "title": "Michigan Court Rules Pot Farms Qualify as Farmland for Tax Breaks as Grand Rapids Dispensaries Report 'Business as Usual' Post-Ban; Indiana's AG and Governor Split Over Hemp Ban Enforcement Nationally as Congress Blames 'Big Alcohol'",
+      "top": "In Michigan, a state Court of Appeals panel ruled Dec. 8 that marijuana grow operations can be classified as agricultural rather than commercial property, a decision covering seven grow operations that Insurance Journal's Dec. 14 report, drawing on Bridge Michigan's reporting, said could save qualifying cannabis farms thousands of dollars a year in local taxes; Treasury spokesperson Ron Leix said the State Tax Commission is reviewing the ruling, written by Judge Kathleen Feeney, which marks the first time the court has addressed how to classify marijuana farms. Separately, Grand Rapids station WZZM-TV (13 On Your Side) reported Dec. 14 that Michigan's licensed dispensaries are carrying on \"business as usual\" after the federal hemp-derived THC ban took effect Dec. 11, with Pharmhouse Wellness owner Casey Kornoelji saying customers had been calling all Monday morning asking what the ban means in a state where recreational marijuana is already legal; the station noted the ban targets hemp products sold outside Michigan's licensed marijuana system, not dispensary products. In Menominee, the city issued new business licenses to three cannabis companies that had sued it, according to Dec. 14's weekly Michigan cannabis roundup from The 'Gander, which cited MLive's reporting. Nationally, Indiana's Republican-led state government split publicly over enforcing the federal hemp ban: Gov. Mike Braun's administration backed state regulators' decision not to expand their own enforcement authority, while a spokesperson for Attorney General Todd Rokita said his office is \"engaged in enforcement activity across the State to ensure these products come off the shelves,\" 21Alive reported Dec. 14. A federal judge in Texas, ruling in hemp retailer Smoke Scene Express's lawsuit, declined to block the ban but found the government can't enforce part of the law until the FDA meets an overdue statutory duty, a decision plaintiffs' attorney David Sergi called a \"roadmap to victory\" for the industry's pending bid for a preliminary injunction, Wisevoter reported Dec. 14. Kentucky Gov. Andy Beshear's Dec. 11 executive order letting the state's roughly 492 hemp businesses keep operating under state law so long as products don't cross state lines continued to draw scrutiny Dec. 14, with Spectrum News 1 reporting that the U.S. Hemp Roundtable's general counsel called it temporary protection rather than a permanent fix. In Congress, Marijuana Moment's Dec. 14 newsletter reported the House passed a Farm Bill easing rules for industrial hemp producers hours after the ban took hold, and passed a stopgap funding bill without any provision to delay the ban, as Sen. Tim Sheehy said hemp-friendly lawmakers would \"circle back immediately\" in the next Congress; the outlet's Dec. 15 newsletter reported congressional hemp supporters are now looking to other legislative vehicles after bipartisan amendments to must-pass bills stalled, with lawmakers in both chambers increasingly blaming the alcohol industry for the ban.",
+      "local": [
+        {
+          "text": "A Michigan Court of Appeals panel ruled Dec. 8 that marijuana grow operations can be classified as agricultural rather than commercial property, a decision covering seven grow operations that could save qualifying cannabis farms thousands of dollars a year in local property taxes, Insurance Journal reported Dec. 14, drawing on Bridge Michigan's reporting; Judge Kathleen Feeney's opinion marks the first time the court has addressed how to classify marijuana farms, and Treasury spokesperson Ron Leix said the State Tax Commission is reviewing the ruling's implications.",
+          "source": "Insurance Journal / Bridge Michigan",
+          "url": "https://www.insurancejournal.com/news/midwest/2026/12/14/895754.htm"
+        },
+        {
+          "text": "Grand Rapids station WZZM-TV (13 On Your Side) reported Dec. 14 that Michigan's licensed marijuana dispensaries are operating \"business as usual\" after the federal hemp-derived THC ban took effect Dec. 11, since the ban targets hemp products sold outside the state's licensed marijuana system rather than dispensary products; Pharmhouse Wellness owner Casey Kornoelji told the station customers had been calling all Monday morning asking what the ban means in a state where recreational marijuana is already legal.",
+          "source": "WZZM-TV Grand Rapids (13 On Your Side), via Yahoo News",
+          "url": "https://www.yahoo.com/news/us/articles/michigan-dispensaries-business-usual-amid-222047866.html"
+        },
+        {
+          "text": "The city of Menominee issued new business licenses to three cannabis companies that had previously sued the city, according to MLive's reporting cited in The 'Gander's Dec. 14 weekly roundup of Michigan cannabis news.",
+          "source": "The 'Gander / MLive",
+          "url": "https://gandernewsroom.com/news/cannabis/cannabis-news-121426/"
+        }
+      ],
+      "national": [
+        {
+          "text": "Indiana's Republican-led state government split publicly over enforcing the federal hemp-derived THC ban: Gov. Mike Braun's administration backed state regulators' decision not to expand their own enforcement authority in response to the ban, while a spokesperson for Attorney General Todd Rokita's office said it is \"engaged in enforcement activity across the State to ensure these products come off the shelves,\" 21Alive reported Dec. 14; observers said the divide leaves it unclear which retailers, if any, face state action.",
+          "source": "21Alive (WPTA Fort Wayne)",
+          "url": "https://www.21alivenews.com/2026/12/14/indiana-attorney-general-vows-enforce-federal-hemp-ban-after-state-agencies-say-they-wont/"
+        },
+        {
+          "text": "A federal judge in Texas, ruling in hemp retailer Smoke Scene Express's lawsuit, declined to issue emergency relief blocking the federal hemp ban but found the government can't enforce part of the law's Section 781 until the FDA fulfills an overdue statutory duty, a ruling plaintiffs' attorney David Sergi called a \"roadmap to victory\" for the industry's still-pending request for a preliminary injunction, Wisevoter reported Dec. 14.",
+          "source": "Wisevoter",
+          "url": "https://wisevoter.com/world/us/tx/lubbock/2026/12/14/lubbock-smoke-shop-hemp-restriction-ruling"
+        },
+        {
+          "text": "Kentucky Gov. Andy Beshear's Dec. 11 executive order letting the state's roughly 492 hemp-related businesses, employing nearly 3,400 people, keep operating under Kentucky law so long as cultivation, production and retail sale stay within the state continued to draw scrutiny Dec. 14, with Spectrum News 1 reporting that the U.S. Hemp Roundtable's general counsel called the order temporary protection rather than a permanent fix, since hemp products still can't cross state lines under the federal ban.",
+          "source": "Spectrum News 1 (Louisville, KY)",
+          "url": "https://spectrumnews1.com/ky/louisville/news/2026/12/14/hemp-order"
+        },
+        {
+          "text": "The House passed a Farm Bill easing regulatory burdens on industrial hemp producers hours after the federal hemp-THC ban took hold, and separately passed a stopgap government funding bill with no provision to delay the ban, Marijuana Moment's Dec. 14 newsletter reported; Sen. Tim Sheehy said hemp-friendly lawmakers would \"circle back immediately\" on the issue in the next Congress.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/lawmakers-eye-hemp-action-following-federal-bans-enactment-newsletter-december-14-2026"
+        },
+        {
+          "text": "Congressional hemp supporters are looking to other legislative vehicles after bipartisan amendments to must-pass funding bills stalled, with Republican and Democratic lawmakers in both chambers increasingly blaming the alcohol industry for lobbying to let the THC ban take effect, Marijuana Moment reported Dec. 15.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/congressional-hemp-supporters-look-to-next-steps-after-amendments-stall-with-lawmakers-blaming-big-alcohol-for-thc-ban/"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "label": "Morning Brief",
