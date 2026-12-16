@@ -1,7 +1,26 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-16",
+      "label": "Morning Brief",
+      "title": "Vireo Growth Completes Planet 13 Acquisition, Becomes Florida's No. 2 Cannabis Retailer Nationally, as Nebraska Hemp Chain Closes Eight Stores Under New Federal Ban",
+      "top": "Nationally, Vireo Growth Inc. announced Dec. 14 that it had completed its acquisition of Planet 13 Holdings after Planet 13 stockholders approved the all-stock merger at a Dec. 10 special meeting, according to both companies' SEC filings and a closing announcement reported by Cannabis Business Times; the deal, first struck in a July 26 merger agreement and amended Nov. 12, adds Planet 13's roughly 37 dispensaries and active cultivation and production assets across Nevada, Florida and Illinois, pushing Vireo's Florida retail count to about 108 locations and making it the state's second-largest cannabis retailer by dispensary count, while Planet 13's shares and warrants are expected to be delisted from the Canadian Securities Exchange and OTCQX. Separately, Nebraska hemp retailer Sarah Linden, founder of the Generation V and Grateful Green chains, laid off 34 employees and closed eight of her hemp-only stores as the federal hemp-derived THC ban took hold, according to an Associated Press report carried by WUNC Dec. 14; Linden said her remaining Generation V locations are now operating with display cases emptied of the hemp products that used to fill them, and warned the closures risk pushing business toward the black market. No Michigan-specific cannabis story could be confirmed as published within the last 72 hours today, so no local item is included in this edition; the most recent confirmed Michigan developments remain the ones covered in prior editions.",
+      "local": [],
+      "national": [
+        {
+          "text": "Vireo Growth Inc. announced Dec. 14 that it completed its acquisition of Planet 13 Holdings after Planet 13 stockholders approved the all-stock merger at a Dec. 10 special meeting, per both companies' SEC 8-K filings; the deal, first struck July 26 and amended Nov. 12, adds Planet 13's roughly 37 dispensaries and cultivation and production assets across Nevada, Florida and Illinois, pushing Vireo's Florida retail count to about 108 locations and making it the state's second-largest cannabis retailer by dispensary count, while Planet 13's shares and warrants are expected to be delisted from the Canadian Securities Exchange and OTCQX.",
+          "source": "Cannabis Business Times / SEC 8-K filings",
+          "url": "https://www.cannabisbusinesstimes.com/business-issues-benchmarks/mergers-and-acquisitions/news/16581455/vireo-growth-completes-acquisition-of-planet-13-holdings"
+        },
+        {
+          "text": "Nebraska hemp retailer Sarah Linden, founder of the Generation V and Grateful Green chains, laid off 34 employees and closed eight of her hemp-only stores as the federal hemp-derived THC ban took hold, according to an Associated Press report carried by WUNC Dec. 14; Linden said her remaining Generation V locations are now operating with display cases emptied of the hemp products that used to fill them, and warned the closures risk pushing business toward the black market.",
+          "source": "WUNC / Associated Press",
+          "url": "https://www.wunc.org/economy/2026-12-14/federal-ban-hemp-industry-seltzers-gummies"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "label": "Morning Brief",
