@@ -1,7 +1,37 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-17",
+      "label": "Morning Brief",
+      "title": "Michigan Regulators Clarify THCA Counts as Marijuana Under State Law as Anti-Legalization Congressman Urges Hemp Buyers Toward Licensed Dispensaries Nationally; Eli Lilly's DMT Pill Clears Phase 2 as Defense Bill's Psychedelics Research Mandate Stalls in House",
+      "top": "In Michigan, the Cannabis Regulatory Agency issued a Dec. 15 press release explaining how the federal hemp-derived THC ban interacts with state law, saying cannabis containing more than 0.3% THC by dry weight - a threshold that includes THCA - generally counts as marijuana under the Michigan Regulation and Taxation of Marihuana Act no matter how a product is labeled, and that outside Michigan's licensed marijuana system, CBD and THC remain unapproved additives for food, supplements or beverages; the agency also noted that processing, handling, brokering or marketing industrial hemp in the state generally requires a hemp processor-handler license under the Industrial Hemp Research and Development Act. Nationally, Rep. Andy Harris (R-Md.), who helped write the hemp-THC restrictions included in this year's federal spending law, told Marijuana Moment that adults seeking THC should buy from state-licensed, \"highly regulated\" marijuana dispensaries instead of hemp retailers, arguing bad actors exploited a 2018 Farm Bill loophole Congress never intended to allow; the interview was featured in Marijuana Moment's Dec. 17 newsletter alongside an op-ed urging Congress to regulate THC products by dose rather than by source. In psychedelics news, Eli Lilly's investigational DMT buccal film, VLS-01, beat placebo in a Phase 2 trial for treatment-resistant depression, with the company advancing the drug into Phase 3 testing for major depressive disorder, Psychedelic Alpha reported in coverage carried by Psychedelics Today's Dec. 14 weekly roundup; separately, the U.S. House rejected a procedural rule for taking up the annual defense authorization bill for a second time in five days on Dec. 15, the Drug War Chronicle's Dec. 15 daily digest reported, with competing House and Senate versions of the bill both seeking to extend Pentagon-funded psychedelics research - covering MDMA, psilocybin, ibogaine, 5-MeO-DMT and other plant-based therapies - from three years to nine, through 2033.",
+      "local": [
+        {
+          "text": "Michigan's Cannabis Regulatory Agency issued a Dec. 15 press release on how the federal hemp-derived THC ban interacts with state law, saying cannabis containing more than 0.3% THC by dry weight - a threshold that includes THCA - generally counts as marijuana under the Michigan Regulation and Taxation of Marihuana Act no matter how a product is labeled, and that outside Michigan's licensed marijuana system, CBD and THC remain unapproved additives for food, supplements or beverages; the agency noted that processing, handling, brokering or marketing industrial hemp in the state generally requires a hemp processor-handler license under the Industrial Hemp Research and Development Act.",
+          "source": "Michigan Dept. of Licensing and Regulatory Affairs (CRA)",
+          "url": "https://www.michigan.gov/lara/news-releases/2026/12/15/press-release-cra-provides-information-on-michigan-cannabis-requirements-and-federal-hemp-changes"
+        }
+      ],
+      "national": [
+        {
+          "text": "Rep. Andy Harris (R-Md.), who helped write the hemp-THC restrictions included in this year's federal spending law, told Marijuana Moment that adults seeking THC should buy from state-licensed, \"highly regulated\" marijuana dispensaries instead of hemp retailers, arguing bad actors exploited a 2018 Farm Bill loophole Congress never intended to allow; the interview was featured in Marijuana Moment's Dec. 17 newsletter alongside an op-ed urging Congress to regulate THC products by dose rather than by source.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/anti-cannabis-congressman-says-adults-who-want-thc-should-buy-highly-regulated-marijuana-instead-of-hemp"
+        },
+        {
+          "text": "Eli Lilly's investigational DMT buccal film, VLS-01, beat placebo in a Phase 2 trial for treatment-resistant depression, and the company is advancing the drug into Phase 3 testing for major depressive disorder, Psychedelic Alpha reported in coverage carried by Psychedelics Today's Dec. 14 weekly roundup; the outlets cautioned that no randomized ibogaine trial exists and that the durability of Lilly's results beyond 12 months remains an assumption.",
+          "source": "Psychedelic Alpha / Psychedelics Today",
+          "url": "https://psychedelicstoday.com/2026/12/14/weekly-psychedelic-news-december-14-2026/"
+        },
+        {
+          "text": "The U.S. House rejected a procedural rule for taking up the annual defense authorization bill for the second time in five days on Dec. 15, the Drug War Chronicle's Dec. 15 daily digest reported; competing House and Senate versions of the bill would both direct the Pentagon to seek to extend its psychedelics research program - covering MDMA, psilocybin, ibogaine, 5-MeO-DMT and other plant-based therapies - from three years to nine, through 2033, though the Senate version omits VA-focused provisions the House passed earlier this year.",
+          "source": "Drug War Chronicle (StopTheDrugWar.org)",
+          "url": "https://stopthedrugwar.org/chronicle/drug-war-chronicle-daily-digest-december-15-2026"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "label": "Morning Brief",
