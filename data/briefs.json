@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-18",
+      "label": "Morning Brief",
+      "title": "Michigan Lawmakers Pass State Marijuana Testing Lab Bill as CRA Says No Hemp Inventory Grace Period; Farm Bill's Hemp Drafting Error and Revived Medicare Lawsuit Appeal Roil Federal Policy Nationally",
+      "top": "In Michigan, the Legislature passed Senate Bill 704 during its Dec. 16 lame-duck session, clearing the House 92-8 after passing the Senate 34-1 in April, giving the Cannabis Regulatory Agency legal authority to operate the state-run marijuana reference laboratory it built in 2025 so it can audit private testing labs' results, Michigan Advance reported Dec. 17; separately, the CRA told MITechNews in a written statement, reported Wednesday, that its Dec. 15 guidance on the federal hemp-derived THC ban does not establish a grace period letting hemp businesses sell off existing non-compliant inventory, meaning affected operators may have to write off stock, reformulate products or abandon parts of their business. In Menominee, Puff Cannabis opened its new 10th Street dispensary Dec. 15 following the city's earlier licensing dispute with cannabis companies, Upper Michigan's Source reported. Nationally, Marijuana Moment's Dec. 18 newsletter reported that the Farm Bill now headed to President Trump's desk contains an apparent drafting error that writes a key hemp-farmer protection backwards - capping compliant crops at 1% total THC rather than the intended 0.3% threshold, meaning it would flag legally grown hemp as a violation rather than shield it - while leaving the Dec. 11 hemp-derived THC product ban itself untouched. Separately, Smart Approaches to Marijuana and MMJ International Holdings filed a Dec. 16 reply brief asking the D.C. Circuit to revive their lawsuit challenging the Trump administration's Medicare hemp-CBD coverage program, which a judge dismissed in May for lack of standing, asking the court to send the case back for reconsideration of a preliminary injunction before the program expands Jan. 1, the Drug War Chronicle's Dec. 17 daily digest reported. In South Carolina, state Sen. Tedder prefiled S. 149 on Dec. 15, which would cap hemp-derived cannabinoid products at 25 milligrams per serving, per the same digest.",
+      "local": [
+        {
+          "text": "The Michigan Legislature passed Senate Bill 704 during its Dec. 16 lame-duck session, clearing the House 92-8 after it passed the Senate 34-1 in April, giving the Cannabis Regulatory Agency legal authority to operate the state-run marijuana reference laboratory it built in 2025 - funded with $2.8 million in the fiscal 2024 budget - so the agency can audit private testing labs' results and curb \"lab shopping\" by growers, Michigan Advance reported Dec. 17; because the bill amends the voter-approved Michigan Regulation and Taxation of Marihuana Act, it required the three-fourths supermajority it received in both chambers.",
+          "source": "Michigan Advance",
+          "url": "https://michiganadvance.com/2026/12/17/state-lawmakers-approve-august-primary-change-new-cannabis-testing-lab-in-marathon-lame-duck/"
+        },
+        {
+          "text": "Michigan's Cannabis Regulatory Agency confirmed in a written statement to MITechNews, reported Wednesday, that its Dec. 15 guidance on the federal hemp-derived THC ban does not establish a new enforcement initiative or an inventory sell-through period for hemp businesses, and that the announcement doesn't automatically let hemp operators sell their existing non-compliant stock through licensed marijuana dispensaries; the agency said affected businesses may have to write off inventory, reformulate products or abandon portions of their operations.",
+          "source": "MITechNews",
+          "url": "https://mitechnews.com/news/marijuana-business/michigan-hemp-businesses-face-inventory-losses-as-cra-clarifies-federal-thc-restrictions/"
+        },
+        {
+          "text": "Puff Cannabis opened its new 10th Street dispensary in Menominee on Tuesday, Dec. 15, Upper Michigan's Source reported, following the city's earlier licensing dispute with cannabis companies that had sued Menominee over delayed approvals before the city began issuing new business licenses to several of them in mid-December.",
+          "source": "Upper Michigan's Source (WBAY)",
+          "url": "https://www.uppermichiganssource.com/2026/12/15/puff-cannabis-opens-new-store-menominee-tuesday/"
+        }
+      ],
+      "national": [
+        {
+          "text": "The Farm Bill now headed to President Trump's desk contains an apparent drafting error that writes a key hemp-farmer protection backwards, Marijuana Moment reported Dec. 18: the provision as written would cap compliant hemp crops' total THC at 1% rather than the intended 0.3% threshold matching the House-passed version, meaning it would flag legally grown, compliant crops as violations rather than shield them; the bill would not reverse the federal hemp-derived THC product ban, which took effect Dec. 11 after a federal judge rejected the industry's last-minute bid to block it.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/farm-bill-headed-toward-trumps-desk-contains-apparent-hemp-drafting-error-that-writes-key-farmer-protection-backwards"
+        },
+        {
+          "text": "Smart Approaches to Marijuana and cannabinoid drug developer MMJ International Holdings filed a reply brief Dec. 16 asking the D.C. Circuit to revive their lawsuit challenging the Trump administration's Medicare hemp-CBD coverage program, which a district judge dismissed in May for lack of standing; the plaintiffs are asking the appeals court to send the case back so the lower court can reconsider a preliminary injunction before the program, which lets Medicare and Medicaid patients get up to $500 a year in hemp-derived products, expands Jan. 1, the Drug War Chronicle's Dec. 17 daily digest reported, while CMS maintains the district court correctly found the plaintiffs lack standing.",
+          "source": "Drug War Chronicle (StopTheDrugWar.org)",
+          "url": "https://stopthedrugwar.org/chronicle/drug-war-chronicle-daily-digest-december-17-2026"
+        },
+        {
+          "text": "South Carolina state Sen. Tedder prefiled S. 149 on Dec. 15, which would cap hemp-derived cannabinoid products at 25 milligrams per serving, according to the bill's official Senate record and the Drug War Chronicle's Dec. 17 daily digest; the measure has been referred to the Senate Agriculture and Natural Resources Committee ahead of the 2027 session.",
+          "source": "South Carolina General Assembly / Drug War Chronicle",
+          "url": "https://www.scstatehouse.gov/sess127_2027-2028/bills/149"
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "label": "Morning Brief",
