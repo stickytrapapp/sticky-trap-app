@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-20",
+      "label": "Morning Brief",
+      "title": "DEA's Chief Judge Recommends Keeping Non-Medical Marijuana in Schedule I as IRS Issues 280E Tax Guidance Nationally; Compass Pathways Pledges to Donate Psilocybin Drug to VA Pending FDA Approval",
+      "top": "Nationally, DEA Chief Administrative Law Judge Derek C. Julius issued a recommended decision Dec. 18 concluding the government had not met its burden to justify moving marijuana outside the already-rescheduled medical categories into Schedule III, recommending it remain in Schedule I; the recommendation is non-binding, with DEA Administrator Terrance C. Cole set to make the final call after parties file exceptions, and cannabis stocks fell sharply - by as much as 39% for some companies - after the news broke Friday, Marijuana Moment and Cannabis Business Times reported. Separately, the Treasury Department and IRS issued Notice 2027-6 on Dec. 18, transitional guidance giving medical marijuana businesses relief from Section 280E's deduction disallowance for all of 2026 following marijuana's move to Schedule III, but not for past tax years, while the broader proceeding to reschedule all marijuana remains pending, Marijuana Moment reported. In psychedelics news, Compass Pathways said Dec. 17 it plans to donate its commercial supply of COMP360 psilocybin to the U.S. Department of Veterans Affairs if the FDA approves the treatment-resistant-depression therapy, for which the company completed a New Drug Application last month; the VA now has more than 20 active clinical trials assessing psychedelic therapies, Military Times reported Dec. 18. No Michigan-specific cannabis story could be confirmed as published within the last 72 hours today, so no local item is included in this edition; the most recent confirmed Michigan developments remain the ones covered in prior editions.",
+      "local": [],
+      "national": [
+        {
+          "text": "DEA Chief Administrative Law Judge Derek C. Julius issued a recommended decision Dec. 18 concluding the government had not provided sufficient evidence to justify expanding Schedule III classification to the marijuana that remains in Schedule I following April's partial rescheduling, recommending it stay in Schedule I; the recommendation is non-binding, and DEA Administrator Terrance C. Cole will make the final agency decision after parties have a chance to file exceptions, with cannabis company shares falling sharply - by as much as 39% for some - after the news broke Friday.",
+          "source": "Marijuana Moment / Cannabis Business Times",
+          "url": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/"
+        },
+        {
+          "text": "The Treasury Department and IRS issued Notice 2027-6 on Dec. 18, transitional guidance on how Section 280E's deduction disallowance applies following marijuana's rescheduling; the guidance gives medical marijuana businesses relief from 280E for all of 2026 but not for past tax years, while the broader proceeding to reschedule all marijuana to Schedule III remains pending.",
+          "source": "Marijuana Moment / IRS",
+          "url": "https://www.irs.gov/pub/irs-drop/n-27-06.pdf"
+        },
+        {
+          "text": "Compass Pathways said Dec. 17 it plans to donate its commercial supply of COMP360 psilocybin to the U.S. Department of Veterans Affairs if the FDA approves the therapy for treatment-resistant depression, for which the company completed a New Drug Application last month; the VA now has more than 20 active clinical trials assessing psychedelic therapies' effectiveness for veterans.",
+          "source": "Military Times",
+          "url": "https://www.militarytimes.com/veterans/2026/12/18/company-pledges-to-donate-psilocybin-depression-drug-to-va-pending-fda-approval/"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "label": "Morning Brief",
