@@ -1,7 +1,26 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-21",
+      "label": "Morning Brief",
+      "title": "Senate Sends 2026 Farm Bill to Trump's Desk With New Hemp Rules but No Rescue for Banned THC Products, as Dozen-Plus States Say They Won't Enforce the Federal Hemp Ban",
+      "top": "Nationally, the U.S. Senate voted 88-9 on Dec. 18 to pass the Farm, Food, and National Security Act of 2026 and send it to President Trump's desk after the House had already passed it 376-43; the bill redefines hemp using a 0.3% total-THC standard that includes THCA and eases some rules for industrial hemp growers, but it does not restore or delay the federal ban on intoxicating hemp-derived THC products that took effect Dec. 11, and Marijuana Moment reported the bill's hemp language contains a drafting error that could undermine the new grower protections lawmakers intended, Cannabis Business Times and Marijuana Moment reported. Separately, NPR reported Dec. 18 that a number of large states say they don't plan to enforce that same federal hemp-THC ban, with even individual states sending mixed signals - Indiana's alcohol and tobacco commission says it won't enforce the ban while the state's attorney general's office has indicated it will - leaving the ban's real-world reach unclear. No Michigan-specific cannabis or psychedelics story could be confirmed as published within the last 72 hours today, so no local item is included in this edition; the most recent confirmed Michigan developments remain the ones covered in prior editions.",
+      "local": [],
+      "national": [
+        {
+          "text": "The U.S. Senate voted 88-9 on Dec. 18 to pass the Farm, Food, and National Security Act of 2026, sending the farm bill to President Trump's desk after the House had already passed it 376-43; the bill redefines hemp using a 0.3% total-THC threshold that includes THCA and eases some regulatory burdens on industrial hemp growers, but it does not restore or delay the federal ban on intoxicating hemp-derived THC products that took effect Dec. 11. Marijuana Moment separately reported that the bill's hemp provisions contain a drafting error that could undermine the grower protections lawmakers intended to add.",
+          "source": "Cannabis Business Times / Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/senate-sends-farm-bill-changing-hemp-crop-rules-to-trumps-desk-but-it-has-a-drafting-error-undermining-grower-protections/"
+        },
+        {
+          "text": "A number of large states, including more than a dozen, told NPR they do not plan to enforce the new federal ban on intoxicating hemp-derived THC products that took effect Dec. 11, effectively giving some hemp companies a reprieve even though their products are now federally illegal; coverage noted mixed signals even within individual states, such as Indiana, where the alcohol and tobacco commission said it won't enforce the ban while the attorney general's office has indicated it would, underscoring how unevenly the ban is likely to be applied nationally.",
+          "source": "NPR / Michigan Public",
+          "url": "https://www.michiganpublic.org/politics-government/2026-12-18/large-states-say-they-wont-enforce-the-federal-hemp-thc-ban-how-will-that-work"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "label": "Morning Brief",
