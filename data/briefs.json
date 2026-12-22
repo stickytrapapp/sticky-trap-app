@@ -1,7 +1,52 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-22",
+      "label": "Morning Brief",
+      "title": "Michigan CRA Hits Warren Processor With Second Complaint in Five Weeks as Legislative Leaders Weigh Wholesale Tax Fix; Cannabis Group Accuses Big Beer of Hemp Collusion Nationally as DEA Rescheduling Falls to 'Just Say No' Chief",
+      "top": "In Michigan, the Cannabis Regulatory Agency issued a 12-count formal complaint Dec. 21 against Warren adult-use processor Dank Headquarters, LLC, alleging Metrc-tracking, recordkeeping, surveillance and cooperation violations tied to an April 29 police seizure of marijuana products from an unlicensed facility, Fox 2 Detroit and MITechNews reported - the second regulatory complaint against a Warren-area processor in five weeks. Separately, incoming Michigan House Speaker Ranjeev Puri and Senate Majority Leader Darrin Camilleri told The 'Gander in interviews published Dec. 21 that they're open to changing the state's 24% wholesale marijuana tax in 2027, with Puri saying there's \"a lot of room for improvement\" and Camilleri calling the tax \"harsh,\" though neither committed to a specific fix. Nationally, cannabis advocacy group Save Our Relief asked the Justice Department on Dec. 21 to investigate whether Anheuser-Busch and Molson Coors secretly coordinated to keep competing hemp-derived THC beverages off retail shelves and pushed state officials to lobby Congress for the federal hemp ban, The Washington Post and Marijuana Moment reported; days earlier, DEA Chief Administrative Law Judge Derek Julius had recommended non-medical marijuana remain in Schedule I, and Marijuana Moment's Dec. 22 newsletter reported that decision now rests with DEA Administrator Terrance Cole, who has previously voiced a \"just say no\" stance on cannabis. In Mississippi, WLOX reported Dec. 19 that medical cannabis businesses are in limbo and some have already closed amid confusion over the DEA's post-rescheduling federal registration rollout, with one operator reporting revenue down roughly 75% in 30 days. In psychedelics news, Psychedelics Today's Dec. 21 weekly roundup reported that the federal Advanced Research Projects Agency for Health is soliciting Phase 3 trial proposals for psilocybin, LSD, MDMA, DMT and 5-MeO-DMT (excluding ibogaine and ketamine) and plans independent review of ibogaine data it acquired from Mexico-based clinic operator Beond; separately, PsyLabs, a manufacturing partner of Psyence BioMed, announced Dec. 22 it has begun GMP manufacturing of nature-derived psilocybin API, targeting 2027 clinical supply, GlobeNewswire reported.",
+      "local": [
+        {
+          "text": "Michigan's Cannabis Regulatory Agency issued a 12-count formal complaint Dec. 21 against Warren adult-use processor Dank Headquarters, LLC, alleging violations involving Metrc inventory-tracking accuracy, production and formulation recordkeeping, written standard operating procedures, video surveillance, employee registration and cooperation with the agency's investigation; the complaint stems from an April 29 police seizure of marijuana products from an unlicensed facility, after a CRA audit tied 107 Metrc-tagged packages to Dank Headquarters, and marks the second regulatory complaint against a Warren-area processor in five weeks. The company has 21 days to respond.",
+          "source": "Michigan Dept. of Licensing and Regulatory Affairs (CRA) / Fox 2 Detroit",
+          "url": "https://www.michigan.gov/lara/news-releases/2026/12/21/press-release-cra-issues-12-count-fc-against-warren-marijuana-processor-dank-headquarters"
+        },
+        {
+          "text": "Incoming Michigan House Speaker Ranjeev Puri and Senate Majority Leader Darrin Camilleri, both Democrats, told The 'Gander in interviews published Dec. 21 that they're open to changing the state's 24% wholesale marijuana tax in 2027; Puri said there's \"a lot of room for improvement\" in how the tax is structured and said lawmakers could cut it before 2028, while Camilleri offered no hard commitments and said revenue needs to meet the expectations tied to the road-funding deal that created the tax. Neither official committed to a specific fix, and Gov.-elect Jocelyn Benson has not publicly weighed in.",
+          "source": "The 'Gander",
+          "url": "https://gandernewsroom.com/news/cannabis/michigan-weed-tax-2027/"
+        }
+      ],
+      "national": [
+        {
+          "text": "Cannabis advocacy group Save Our Relief filed an antitrust complaint with the Justice Department on Dec. 21 asking it to investigate whether Anheuser-Busch and Molson Coors secretly coordinated to keep competing hemp-derived THC beverages off retail shelves and separately pushed state attorneys general to lobby Congress against delaying the federal hemp ban, The Washington Post reported; the filing says representatives of the two brewers each contacted officials in Utah and North Dakota in July about signing the same letter, though it stops short of alleging proven wrongdoing, and neither company had responded to requests for comment.",
+          "source": "The Washington Post / Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/cannabis-group-asks-doj-to-investigate-if-beer-giants-made-private-agreements-to-limit-competition-from-thc-drinks"
+        },
+        {
+          "text": "Marijuana Moment's Dec. 22 newsletter reported that the fate of broader marijuana rescheduling now rests with DEA Administrator Terrance Cole, who must decide whether to adopt or reject Chief Administrative Law Judge Derek Julius's Dec. 18 recommendation that non-medical marijuana remain in Schedule I; the outlet noted Cole has previously voiced a \"just say no\" stance on cannabis, including a 2024 social-media post linking high-THC products to memory and learning problems, though he has pledged to make rescheduling a priority.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/marijuana-rescheduling-is-now-in-the-hands-of-a-dea-chief-who-said-his-stance-on-cannabis-is-just-say-no/"
+        },
+        {
+          "text": "Medical cannabis businesses in Mississippi are in limbo and some have already closed amid confusion over the DEA's post-rescheduling federal registration rollout for cultivators, processors, distributors and labs, WLOX reported Dec. 19 from a Diamondhead gathering of operators, employees and patient advocates; one dispensary owner said his company's revenue fell roughly 75% over the prior 30 days and that fear of DEA raids has already pushed some businesses to close, while a former dispensary worker described being laid off after about three years in the industry.",
+          "source": "WLOX",
+          "url": "https://www.wlox.com/2026/12/19/mississippi-cannabis-businesses-left-them-limbo-amid-federal-registration-rollout/"
+        },
+        {
+          "text": "The federal Advanced Research Projects Agency for Health is soliciting Phase 3 clinical-trial proposals for psychedelic-assisted treatment of substance use disorders covering psilocybin, LSD, MDMA, N,N-DMT and 5-MeO-DMT - explicitly excluding ibogaine and ketamine - Psychedelics Today's Dec. 21 weekly roundup reported; the agency also plans an independent review and publication of ibogaine data it acquired from Beond, the Mexico-based clinic operator.",
+          "source": "Psychedelics Today",
+          "url": "https://psychedelicstoday.com/2026/12/21/weekly-psychedelic-news-december-21-2026/"
+        },
+        {
+          "text": "PsyLabs, a manufacturing partner of psychedelics drug developer Psyence BioMed, announced Dec. 22 that it has begun GMP manufacturing of a nature-derived psilocybin active pharmaceutical ingredient, targeting clinical supply in 2027 as the company advances its ibogaine and psilocybin research programs, GlobeNewswire reported.",
+          "source": "GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/22/3425845/0/en/psyence-biomed-s-strategic-partner-psylabs-initiates-gmp-manufacturing-of-nature-derived-psilocybin-api-and-targets-2027-clinical-supply.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "label": "Morning Brief",
