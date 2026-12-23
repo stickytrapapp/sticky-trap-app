@@ -1,7 +1,52 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-23",
+      "label": "Morning Brief",
+      "title": "Michigan CRA's November Report Lists Saginaw Suspension, Seven License Nonrenewals as Dank Headquarters Complaint and Tax-Reform Talk Continue; FDA Accepts Compass's Psilocybin Application as DEA Rejects California's Medical Marijuana Protections and Feds Expand Medicare to Cover State-Licensed Cannabis",
+      "top": "In Michigan, the Cannabis Regulatory Agency released its November Disciplinary Action and Denied Application/Nonrenewal License reports on Dec. 22, fining and suspending WAA Investments LLC, dba Exotics Cannabis Saginaw, for non-compliant sales and surveillance/security violations, denying an application from Elite Jackson LLC, and listing seven licenses that were not renewed, Michigan's Department of Licensing and Regulatory Affairs and MITechNews reported. That follows the agency's Dec. 21 12-count formal complaint against Warren processor Dank Headquarters over Metrc and recordkeeping violations tied to an April police seizure, and incoming legislative leaders' Dec. 21 comments to The 'Gander that they're open to revisiting the state's 24% wholesale marijuana tax in 2027. Nationally, Compass Pathways said the FDA has accepted its new drug application for COMP360, a synthetic psilocybin therapy for treatment-resistant depression, under a priority review with a target action date of July 4, 2027, Psychedelic Alpha reported; NPR's Dec. 23 report on the filing noted that even if COMP360 and competitors such as Resilient Pharmaceuticals' MDMA therapy win FDA approval, the DEA would still have to move psilocybin and MDMA out of Schedule I before patients could access them, and legal experts are skeptical the agency will act broadly. Separately, Marijuana Moment reported Dec. 22 that the DEA has told California officials it won't grant federal registration or rescheduling protections to any of the state's medical marijuana businesses until regulators address the agency's concerns, part of a wider pattern of DEA rejections in multiple states; and the outlet reported Dec. 23 that the Trump administration is expanding its Medicare hemp pilot program to also cover state-licensed medical marijuana products starting June 1, 2027, letting participating providers furnish up to $500 a year in eligible products to Medicare patients at no direct cost to the program.",
+      "local": [
+        {
+          "text": "Michigan's Cannabis Regulatory Agency released its November 2026 Disciplinary Action Report and Denied Application and Nonrenewed License Report on Dec. 22, fining and suspending WAA Investments LLC, dba Exotics Cannabis Saginaw, over non-compliant sales and surveillance/security violations; denying a license application from Elite Jackson LLC; and listing seven marijuana licenses that were not renewed for the month, Michigan LARA and MITechNews reported.",
+          "source": "Michigan Dept. of Licensing and Regulatory Affairs (CRA) / MITechNews",
+          "url": "https://www.michigan.gov/lara/news-releases/2026/12/22/press-release-cra-releases-disc-action-denied-app-and-non-renew-lic-report-for-november"
+        },
+        {
+          "text": "Michigan's Cannabis Regulatory Agency issued a 12-count formal complaint Dec. 21 against Warren adult-use processor Dank Headquarters, LLC, alleging violations involving Metrc inventory-tracking accuracy, production and formulation recordkeeping, written standard operating procedures, video surveillance, employee registration and cooperation with the agency's investigation; the complaint stems from an April 29 police seizure of marijuana products from an unlicensed facility, after a CRA audit tied 107 Metrc-tagged packages to Dank Headquarters, and marks the second regulatory complaint against a Warren-area processor in five weeks. The company has 21 days to respond.",
+          "source": "Michigan Dept. of Licensing and Regulatory Affairs (CRA) / Fox 2 Detroit",
+          "url": "https://www.michigan.gov/lara/news-releases/2026/12/21/press-release-cra-issues-12-count-fc-against-warren-marijuana-processor-dank-headquarters"
+        },
+        {
+          "text": "Incoming Michigan House Speaker Ranjeev Puri and Senate Majority Leader Darrin Camilleri, both Democrats, told The 'Gander in interviews published Dec. 21 that they're open to changing the state's 24% wholesale marijuana tax in 2027; Puri said there's \"a lot of room for improvement\" in how the tax is structured and said lawmakers could cut it before 2028, while Camilleri offered no hard commitments and said revenue needs to meet the expectations tied to the road-funding deal that created the tax.",
+          "source": "The 'Gander",
+          "url": "https://gandernewsroom.com/news/cannabis/michigan-weed-tax-2027/"
+        }
+      ],
+      "national": [
+        {
+          "text": "The FDA has accepted Compass Pathways' new drug application for COMP360, a synthetic psilocybin therapy for treatment-resistant depression, granting it a priority review with a target action date of July 4, 2027, Psychedelic Alpha reported; the filing relies on two Phase 3 trials and a Phase 2b study involving more than 1,000 participants, and the company has guided to a potential U.S. launch in the first half of 2027 if approved.",
+          "source": "Psychedelic Alpha",
+          "url": "https://psychedelicalpha.com/news/breaking-fda-accepts-compass-psilocybin-nda-says-it-plans-to-act-early"
+        },
+        {
+          "text": "NPR reported Dec. 23 that even as Compass Pathways' psilocybin depression therapy and Resilient Pharmaceuticals' (formerly Lykos Therapeutics) MDMA-assisted PTSD therapy pursue FDA approval, the DEA would still have to move those substances out of Schedule I before doctors could prescribe them, since the agency's most restrictive category is reserved for drugs deemed to have no accepted medical use; any DEA rescheduling would likely apply only to the specific approved product rather than psilocybin or MDMA broadly, and legal experts quoted in the piece are skeptical the Trump administration's support for psychedelics research will translate into a broad rescheduling action.",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule"
+        },
+        {
+          "text": "The DEA has told California officials it won't grant federal registration or rescheduling protections to any of the state's medical marijuana businesses until state regulators address the agency's concerns, without specifying how far California would need to change its rules, Marijuana Moment reported Dec. 22; the rebuff follows California's May proposal of emergency marijuana rules meant to help its businesses benefit from federal rescheduling, and comes amid a wider pattern of DEA registration rejections for medical marijuana businesses in multiple states.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/dea-wont-approve-any-california-medical-marijuana-businesses-for-rescheduling-protections-unless-state-addresses-its-concerns-officials-say/"
+        },
+        {
+          "text": "The Trump administration is expanding its Medicare hemp pilot program to also cover state-licensed medical marijuana products starting June 1, 2027, Marijuana Moment reported Dec. 23; participating healthcare organizations will need written CMS authorization before supplying the products and will bear the full cost themselves, with Medicare providing no direct reimbursement, and the expansion builds on the existing hemp-only pilot launched in April that lets providers furnish up to $500 a year in CBD and other hemp products to eligible patients at no cost to them. Smoked or vaped and recreational products remain excluded.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/trump-administration-expands-medicare-hemp-program-to-include-state-licensed-medical-marijuana-products/"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "label": "Morning Brief",
