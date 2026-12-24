@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-24",
+      "label": "Morning Brief",
+      "title": "Trump Signs 2026 Farm Bill With Hemp Drafting Error That Flips THC Threshold as USDA Delays DEA-Lab Testing Rule to 2027 Nationally; Aurora Shareholders Approve Organigram Merger",
+      "top": "Nationally, President Trump signed the Farm, Food, and National Security Act of 2026 on Dec. 23 after the Senate passed it 88-9 and the House 376-43, writing into law a new hemp-crop framework that includes an apparent drafting error flagged by Marijuana Moment and Weedpress: the negligence threshold for growers is written as a 1% total-THC-by-weight standard (including THCA) rather than the intended 0.3% figure, meaning it could flag compliant hemp crops as violations instead of shielding them; the Hemp Feed Coalition said it will push Congress for a technical fix and work with USDA on implementing regulations, while the law leaves the Dec. 11 federal ban on intoxicating hemp-derived THC products untouched. Separately, the U.S. Department of Agriculture's Agricultural Marketing Service announced Dec. 22 that it is again delaying enforcement of a rule requiring hemp to be tested at DEA-registered laboratories, extending the enforcement-discretion deadline to Dec. 31, 2027 - the second consecutive one-year postponement - citing insufficient DEA-registered lab capacity for the 2027 growing season, The Marijuana Herald and Weedpress reported. In cannabis business news, Aurora Cannabis shareholders voted 94.36% in favor of the company's arrangement with Organigram Global at a Dec. 23 special meeting, clearing a key hurdle for the roughly C$561 million all-stock-and-cash deal after Organigram shareholders separately approved the related share-issuance resolution the same day, according to Aurora's SEC filings; the companies continue to target a January 2027 close. No Michigan-specific cannabis or psychedelics story could be confirmed as published within the last 72 hours today, so no local item is included in this edition; the most recent confirmed Michigan developments remain the ones covered in prior editions.",
+      "local": [],
+      "national": [
+        {
+          "text": "President Trump signed the Farm, Food, and National Security Act of 2026 on Dec. 23 after the Senate passed it 88-9 and the House passed it 376-43, enacting a new hemp-crop framework that Marijuana Moment and Weedpress both reported contains an apparent drafting error: the law's negligence threshold for hemp growers is written as a 1% total-THC-by-weight standard (including THCA) rather than the intended 0.3% figure matching the House-passed version, meaning it could flag legally compliant hemp crops as violations rather than shield them; the Hemp Feed Coalition said it will push Congress for a \"technical fix\" and work with USDA on the implementing regulations, while the law does not reverse the federal ban on intoxicating hemp-derived THC products that took effect Dec. 11.",
+          "source": "Marijuana Moment / Weedpress",
+          "url": "https://www.marijuanamoment.net/trump-signs-farm-bill-changing-hemp-crop-rules-as-industry-group-pledges-to-push-congress-for-technical-fix-to-drafting-error/"
+        },
+        {
+          "text": "The U.S. Department of Agriculture's Agricultural Marketing Service announced Dec. 22 that it is again delaying enforcement of a rule requiring hemp to be tested at DEA-registered laboratories, extending the enforcement-discretion deadline from Dec. 31, 2026 to Dec. 31, 2027 - the second consecutive one-year postponement - citing concerns about inadequate DEA-registered lab testing capacity for the 2027 growing season; the change took effect immediately, and hemp testing labs must still comply with all other regulatory requirements, The Marijuana Herald and Weedpress reported.",
+          "source": "The Marijuana Herald / Weedpress",
+          "url": "https://themarijuanaherald.com/2026/12/usda-hemp-dea/"
+        },
+        {
+          "text": "Aurora Cannabis shareholders voted 94.36% in favor of the company's plan-of-arrangement with Organigram Global at a special meeting held Dec. 23, clearing the roughly two-thirds supermajority threshold required for the all-stock-and-cash deal, under which Aurora shareholders can elect C$7.80 in cash, 5.8626 Organigram shares, or a mix of the two, subject to proration; Organigram shareholders separately approved the related share-issuance resolution at their own special meeting the same day, according to Aurora's SEC filings, with both companies continuing to target a January 2027 close.",
+          "source": "Aurora Cannabis / SEC Form 6-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001683541/000110465926140675/tm2632529d2_ex99-1.htm"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "label": "Morning Brief",
