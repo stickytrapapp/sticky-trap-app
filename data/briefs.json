@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-25",
+      "label": "Morning Brief",
+      "title": "New York Bill Would Pay $50 Rewards for Reporting Illegal Hemp THC Drinks as Utah Weighs Interstate Medical Cannabis Trade and Texas's Incoming Lt. Gov. Backs THC Industry Nationally; No Fresh Michigan Cannabis News Confirmed",
+      "top": "Nationally, New York Assemblymember John Zaccaro Jr. (D) has filed Assembly Bill 30 for the 2027 session, which would let people collect up to $50 rewards for reporting stores that illegally sell hemp-derived THC beverages exceeding the state's limits, funded by at least $25,000 earmarked from the state's Cannabis Revenue Fund, with applicants required to submit a photo of the illegal beverage along with its location, date and time, Marijuana Moment and The Marijuana Herald reported Dec. 24; the bill is slated for committee referral when the 2027 legislative session begins Jan. 6. Separately, Utah state Rep. Jennifer Dailey-Provost (D) filed HB 143 for the 2027 session to let the state's Specialized Product Licensing Board enter interstate agreements authorizing Utah medical marijuana licensees to import and export cannabis with licensees in other medical-only states, a proposal that, unlike some other states' interstate commerce laws, would not be contingent on a change in federal law or guidance, Marijuana Moment reported. And in Texas, regulators said they will keep enforcing the state's existing hemp laws even as the new federal hemp-THC ban took hold, as incoming Lt. Gov. Vikki Goodwin (D), who defeated longtime THC-ban advocate Dan Patrick in last month's election, reiterated her support for the state's hemp and THC industries and her preference for a regulatory framework over prohibition, Marijuana Moment reported. No Michigan-specific cannabis or psychedelics story could be confirmed as published within the last 72 hours today, so no local item is included in this edition; the most recent confirmed Michigan developments remain the ones covered in prior editions.",
+      "local": [],
+      "national": [
+        {
+          "text": "New York Assemblymember John Zaccaro Jr. (D) has filed Assembly Bill 30 for the 2027 session, which would let people collect up to $50 rewards for reporting stores that illegally sell hemp-derived THC beverages exceeding the state's THC limits, with at least $25,000 earmarked from the state's Cannabis Revenue Fund to fund the rewards program, Marijuana Moment and The Marijuana Herald reported Dec. 24; applicants would need to submit a photo of the illegal beverage along with the location, date and time it was taken, and the bill is scheduled for committee referral when the 2027 session begins Jan. 6.",
+          "source": "Marijuana Moment / The Marijuana Herald",
+          "url": "https://www.marijuanamoment.net/new-yorkers-could-get-50-rewards-for-narcing-on-stores-selling-hemp-thc-drinks-illegally-under-new-bill"
+        },
+        {
+          "text": "Utah state Rep. Jennifer Dailey-Provost (D) has filed HB 143 for the 2027 session, which would let the state's Specialized Product Licensing Board enter interstate agreements allowing Utah medical marijuana licensees to import and export cannabis with licensees in other medical-only states, Marijuana Moment reported; the bill, unlike some other states' interstate commerce laws, would not require a change in federal law or guidance to take effect, though it would apply only to partner states that haven't legalized recreational marijuana.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/utah-medical-marijuana-businesses-could-import-and-export-across-state-lines-under-new-bill-for-2027-session/"
+        },
+        {
+          "text": "Texas regulators said they will keep enforcing the state's existing hemp laws even as the new federal hemp-THC ban took hold, with incoming Lt. Gov. Vikki Goodwin (D), who defeated longtime THC-ban advocate Dan Patrick in last month's election, reiterating her support for the state's THC and hemp industries and her preference for a regulatory framework over prohibition, Marijuana Moment reported.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/texas-regulators-will-keep-enforcing-state-hemp-laws-as-federal-ban-takes-effect-with-new-lieutenant-governor-reiterating-support-for-thc-industry/"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "label": "Morning Brief",
