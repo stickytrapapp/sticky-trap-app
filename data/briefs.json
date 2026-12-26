@@ -1,7 +1,26 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-26",
+      "label": "Morning Brief",
+      "title": "Hawaii Governor Pardons Over 10,000 for Marijuana and Other Low-Level Drug Convictions as Missouri Issues First Batch of 42 New Microbusiness Licenses Nationally; No Fresh Michigan Cannabis News Confirmed",
+      "top": "Nationally, Hawaii Gov. Josh Green announced a sweeping clemency action on Dec. 24, pardoning more than 10,000 people convicted of marijuana possession and other low-level, addiction-related drug offenses dating back to the 1970s, citing his background as a physician who has treated patients struggling with addiction and relying on his pardon power under Article V, Section 5 of the Hawaii Constitution; the governor's office said the pardons will not erase the underlying convictions but are meant to reduce barriers such as housing and employment, and directed the state's criminal justice data center to update its records accordingly, the Honolulu Star-Advertiser, Civil Beat and Maui Now reported. Separately, Missouri's Division of Cannabis Regulation issued 42 marijuana microbusiness licenses in December, the first batch awarded from a Sept. 9 lottery drawing in the program's third licensing round meant to give smaller operators a foothold in the state's cannabis industry, the Missouri Independent reported Dec. 24, in a report that also examined why state regulators are keeping Missouri's overall marijuana business license caps in place despite industry calls to lift them. No Michigan-specific cannabis or psychedelics story could be confirmed as published within the last 72 hours today, so no local item is included in this edition; the most recent confirmed Michigan developments remain the ones covered in prior editions.",
+      "local": [],
+      "national": [
+        {
+          "text": "Hawaii Gov. Josh Green announced a blanket pardon Dec. 24 for more than 10,000 people convicted of marijuana possession and other low-level, addiction-related drug offenses dating back to the 1970s, citing his background as a physician who treated patients struggling with addiction; relying on his clemency power under Article V, Section 5 of the Hawaii Constitution, Green's office said the pardons won't erase the underlying convictions but are meant to ease barriers such as housing and employment, and directed the state's criminal justice data center to update its records, the Honolulu Star-Advertiser, Civil Beat and Maui Now reported.",
+          "source": "Honolulu Star-Advertiser / Civil Beat / Maui Now",
+          "url": "https://www.civilbeat.org/2026/12/gov-green-issues-pardons-for-more-than-10000/"
+        },
+        {
+          "text": "Missouri's Division of Cannabis Regulation issued 42 marijuana microbusiness licenses in December, the first batch awarded from a Sept. 9 lottery drawing in the program's third licensing round meant to give smaller, often equity-focused operators a foothold in the state's cannabis industry, the Missouri Independent reported Dec. 24; the outlet's report also examined why Missouri regulators are keeping the state's overall marijuana business license caps in place despite calls from some in the industry to lift them.",
+          "source": "Missouri Independent",
+          "url": "https://missouriindependent.com/2026/12/24/why-missouri-is-keeping-its-marijuana-license-caps-in-place/"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "label": "Morning Brief",
