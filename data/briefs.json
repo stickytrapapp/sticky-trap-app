@@ -1,7 +1,36 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-29",
+      "label": "Morning Brief",
+      "title": "Record Cannabis Research Pace Set for 2026 Nationally as Hemp Industry Accuses FDA, DEA of 'Bureaucratic Runaround' on Records Requests; New Hampshire Eyes Interstate Medical Marijuana Trade; No Fresh Michigan Cannabis News Confirmed",
+      "top": "Nationally, researchers are on track to publish a record number of scientific papers on cannabis in 2026, with a NORML keyword search of the NIH's PubMed database finding more than 4,300 marijuana studies so far this year - which would top the previous record set in 2022 - as the database's all-time tally of cannabis-related citations approaches 60,000 dating back to 1840, Marijuana Moment reported in its Dec. 28 newsletter. Separately, New Hampshire state Rep. Wendy Thomas (D) has filed a bill for the 2027 legislative session that would let the state's medical marijuana businesses trade cannabis across state and international lines if federal law allows it, directing state health officials to adopt rules governing interstate and international transactions, the same newsletter reported; Thomas is also sponsoring a companion 2027 bill letting medical patients and caregivers grow their own plants at home. Hemp businesses suing to block the federal hemp-derived THC ban asked a federal judge to reconsider his rejection of their emergency bid to block it, pointing to newly released internal emails they say show the DEA and FDA gave the industry a monthslong \"bureaucratic runaround\" on records requests - with the DEA locating only one responsive four-page record and withholding it under an exemption, and the FDA denying a request for expedited processing and indicating a full search for responsive records could take a long time - Marijuana Moment reported in its Dec. 29 newsletter. In psychedelics news, Psychedelics Today's Dec. 28 weekly roundup reported that even as Compass Pathways' COMP360 psilocybin application for treatment-resistant depression moves toward a target July 4, 2027 FDA decision, NPR reported Dec. 22 that any DEA rescheduling triggered by approval would likely apply only to that specific pharmaceutical formulation, leaving natural psilocybin in Schedule I; the same roundup noted the FDA approved the first generic version of the esketamine nasal spray Spravato. No Michigan-specific cannabis or psychedelics story could be confirmed as published within the last 72 hours today, so no local item is included in this edition; the most recent confirmed Michigan developments remain the ones covered in prior editions.",
+      "local": [],
+      "national": [
+        {
+          "text": "Researchers are on track to publish a record number of scientific papers on cannabis in 2026, Marijuana Moment reported in its Dec. 28 newsletter citing a NORML analysis: a keyword search of the NIH's PubMed database found more than 4,300 marijuana-related studies published so far this year, which would surpass the previous annual record set in 2022, as the database's all-time count of cannabis-related citations approaches 60,000 dating back to 1840.",
+          "source": "Marijuana Moment / NORML",
+          "url": "https://www.marijuanamoment.net/researchers-published-more-than-4000-studies-on-marijuana-this-year-as-trump-continues-to-weigh-rescheduling"
+        },
+        {
+          "text": "New Hampshire state Rep. Wendy Thomas (D) has filed a bill for the 2027 session that would let the state's medical marijuana businesses buy and sell cannabis across state and international lines if federal policy allows it, directing the state Department of Health and Human Services to adopt rules for interstate purchases and sales and international imports and exports, Marijuana Moment reported in its Dec. 28 newsletter; Thomas is separately sponsoring a companion 2027 bill that would let medical marijuana patients and caregivers grow their own plants at home.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/new-hampshire-medical-marijuana-businesses-could-trade-across-state-and-national-borders-under-new-bill/"
+        },
+        {
+          "text": "Hemp businesses suing to block the federal hemp-derived THC ban asked a federal judge to reconsider his rejection of their emergency request to block enforcement, arguing newly released internal emails show the DEA and FDA gave the industry a monthslong \"bureaucratic runaround\" on records requests about the ban, Marijuana Moment reported in its Dec. 29 newsletter; the filing says the DEA located only one responsive four-page record and withheld it under an exemption, while the FDA denied the group's request for expedited processing and has produced no substantive records, with the agency indicating a full search for responsive material could take a long time.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/hemp-businesses-ask-judge-to-reconsider-federal-thc-ban-ruling-releasing-emails-showing-agencies-giving-industry-a-bureaucratic-runaround/"
+        },
+        {
+          "text": "Psychedelics Today's Dec. 28 weekly roundup reported that even as Compass Pathways' completed FDA application for its COMP360 psilocybin therapy in treatment-resistant depression moves toward a target decision date of July 4, 2027, NPR reported Dec. 22 that any DEA rescheduling triggered by an eventual approval would likely apply only to that specific approved pharmaceutical formulation rather than psilocybin broadly, leaving the natural, mushroom form of the compound in Schedule I; the same roundup noted that the FDA has approved the first generic version of the esketamine nasal spray Spravato.",
+          "source": "Psychedelics Today",
+          "url": "https://psychedelicstoday.com/2026/12/28/weekly-psychedelic-news-december-28-2026/"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "label": "Morning Brief",
