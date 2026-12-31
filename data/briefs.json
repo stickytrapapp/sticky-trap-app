@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2026-12-31",
+      "label": "Morning Brief",
+      "title": "Massachusetts Finalizes Veterans Medical Marijuana Expansion Nationally as Mississippi Shields Licensees From DEA-Registration Penalties and SAMHSA's Workplace Drug-Testing Plan Skips Rescheduling; No Fresh Michigan Cannabis News Confirmed",
+      "top": "Nationally, Massachusetts lawmakers gave final approval Dec. 29 to a supplemental budget bill, with the House voting 141-0 and the Senate 38-2, that would let military veterans become registered medical marijuana patients by submitting Veterans Affairs documentation of a qualifying condition instead of a doctor's recommendation, Marijuana Moment reported; the bill, finalized through a Dec. 28 House-Senate conference compromise, would also add post-traumatic stress disorder, chronic pain and opioid use disorder to the program's qualifying conditions and now heads to Gov. Maura Healey, who must act before the legislative session ends Jan. 5 or the measure dies. Separately, Mississippi's Medical Cannabis Program told licensees in guidance reported by Marijuana Moment and The Marijuana Herald this week that the state won't take licensing action against medical marijuana businesses solely because they lack federal DEA registration, building on an earlier Dec. 10 letter from program director Marcus Davenport, even as officials cautioned a state license doesn't shield operators from federal enforcement and said the program isn't advising licensees on whether to apply. And Marijuana Moment's Dec. 31 newsletter reported that the Substance Abuse and Mental Health Services Administration's newly proposed federal workplace drug-testing rules would keep marijuana on required test panels without accounting for medical cannabis's move to Schedule III, prompting patient advocates to press Trump administration officials during the rule's public comment period to address the gap, though a SAMHSA spokesperson told the outlet the agency has no new guidance on the issue at this time. No Michigan-specific cannabis or psychedelics story could be confirmed as published within the last 72 hours today, so no local item is included in this edition; the most recent confirmed Michigan developments remain the ones covered in prior editions.",
+      "local": [],
+      "national": [
+        {
+          "text": "Massachusetts lawmakers gave final approval Dec. 29 to a supplemental budget bill, with the House voting 141-0 and the Senate 38-2, that would let military veterans become registered medical marijuana patients by submitting Veterans Affairs documentation of a qualifying condition instead of a doctor's recommendation, Marijuana Moment reported; the bill, finalized through a Dec. 28 House-Senate conference compromise, would also add post-traumatic stress disorder, chronic pain and opioid use disorder to the list of qualifying conditions for the state's medical cannabis program and now heads to Gov. Maura Healey, who must sign or veto it before the legislative session ends Jan. 5 or it dies without her action.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/massachusetts-lawmakers-reach-deal-on-bill-to-let-military-veterans-get-medical-marijuana-without-a-doctors-recommendation-and-add-new-qualifying-conditions/"
+        },
+        {
+          "text": "Mississippi's Medical Cannabis Program told licensees in guidance reported by Marijuana Moment and The Marijuana Herald this week that the state won't take licensing action against medical marijuana businesses solely because they haven't obtained federal DEA registration, building on an earlier Dec. 10 letter from program director Marcus Davenport; officials cautioned that holding a state license doesn't shield businesses from federal enforcement and said the program isn't advising licensees on whether to seek DEA registration, as confusion over the post-rescheduling federal registration rollout continues to roil the state's medical cannabis industry.",
+          "source": "Marijuana Moment / The Marijuana Herald",
+          "url": "https://www.marijuanamoment.net/lack-of-federal-dea-registration-wont-trigger-state-action-against-medical-marijuana-businesses-mississippi-officials-say/"
+        },
+        {
+          "text": "The Substance Abuse and Mental Health Services Administration's newly proposed federal workplace drug-testing rules would continue requiring marijuana tests without addressing marijuana's move to Schedule III, Marijuana Moment reported in its Dec. 31 newsletter; patient advocates used the rule's public comment period to press Trump administration officials to account for the rescheduling, but a SAMHSA spokesperson told the outlet the agency has no new guidance on the issue at this time, meaning a doctor's recommendation for medical marijuana still would not excuse a positive THC test under the proposal as written.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/new-federal-worker-drug-testing-rules-should-account-for-medical-marijuanas-rescheduling-patient-advocates-tell-trump-officials"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "label": "Morning Brief",
