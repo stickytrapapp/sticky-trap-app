@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "channel": "https://www.youtube.com/@theflowerroompodcast",
   "briefs": [
+    {
+      "date": "2027-01-01",
+      "label": "Morning Brief",
+      "title": "Michigan CRA Opens 2027 Social Equity Renewal Window as Whitmer Signs Testing-Lab Law and Wholesale Tax Relief Skips Flower; Utah, Nevada and California Ring in New Cannabis Laws Nationally as South Carolina Moves to Reschedule Medical Marijuana",
+      "top": "In Michigan, Gov. Gretchen Whitmer signed Senate Bill 704 on Dec. 29, making it Public Act 176 of 2026 and giving the Cannabis Regulatory Agency legal authority to operate the state-run marijuana reference laboratory it built in 2025 so regulators can independently audit private testing labs' results and check for THC \"potency inflation,\" The Marijuana Herald and MITechNews reported; the agency has not yet set a start date for testing. Separately, the CRA announced Dec. 30 that it is opening its 2027 Social Equity All-Star Program renewal window Jan. 1, with participants who fail to submit a renewal form by Jan. 31, 2027 removed from the program and its fee reductions. And Michigan's Treasury released first-quarter 2027 wholesale marijuana tax guidance lowering the taxable value used to calculate the 24% wholesale tax for most product categories in certain affiliated-business transfers - cutting the tax owed on 100 pounds of concentrate by roughly $3,813 - but raising flower's taxable value slightly, adding about $97 in tax on 100 pounds of flower, the state's largest product category, MITechNews reported; the 24% rate itself is unchanged, and the Michigan Cannabis Industry Association's constitutional challenge to the tax remains pending, with a hearing now set for Jan. 13, 2027. Nationally, at least 10 states saw new marijuana and hemp laws take effect Jan. 1, 2027: Utah's Senate Bill 101 cut the state's special tax on cannabinoid products to 5.3% from 10% while extending that same tax to kratom and requiring retailers of either to be licensed, and Nevada's Senate Bill 41 now requires a separate Cannabis Tax Permit for every location selling cannabis, with businesses that haven't resolved tax compliance issues facing automatic license suspension, The Marijuana Herald reported. California's latest round of cannabis compliance requirements also took effect Jan. 1, including a rule requiring edible and beverage labels to carry the national Poison Help phone number, per cannabis law firm Harris Sliwoski. Separately, South Carolina's Department of Public Health told Marijuana Moment in a Dec. 31 report that it plans to issue a scheduling order early next week moving medical marijuana to match its federal Schedule III reclassification and to begin implementing a dormant 1980 patient-access law, after the state attorney general's office concluded the department has no discretion to refuse; the health department had previously disputed a state senator's claim that it was already out of compliance.",
+      "local": [
+        {
+          "text": "Gov. Gretchen Whitmer signed Senate Bill 704 on Dec. 29, making it Public Act 176 of 2026 and giving Michigan's Cannabis Regulatory Agency legal authority to operate the state-run marijuana reference laboratory it built in 2025, letting regulators independently audit private testing labs' results and check for THC \"potency inflation\" in licensed products, The Marijuana Herald and MITechNews reported; the law also lets the agency collect, transport and possess marijuana for testing and research, though no start date for testing at the lab has been set.",
+          "source": "The Marijuana Herald / MITechNews",
+          "url": "https://themarijuanaherald.com/2026/12/michigan-governor-signs-bill-authorizing-state-run-marijuana-testing-laboratory/"
+        },
+        {
+          "text": "Michigan's Cannabis Regulatory Agency announced Dec. 30 that it is opening the renewal window for its Social Equity All-Star Program for 2027 starting Jan. 1, with license holders who don't submit a renewal form by Jan. 31, 2027 removed from the program and losing eligibility for its fee reductions and the associated Social Equity Grant Program; those seeking to change their participation tier must file a separate amendment form with supporting documentation.",
+          "source": "Michigan Dept. of Licensing and Regulatory Affairs (CRA)",
+          "url": "https://www.michigan.gov/lara/news-releases/2026/12/30/press-release-all-star-program-renewal"
+        },
+        {
+          "text": "Michigan's Treasury released first-quarter 2027 guidance on the state's 24% wholesale marijuana tax that lowers the taxable value used to calculate the levy for most product categories in certain transfers between affiliated businesses - reducing the tax owed on 100 pounds of concentrate by roughly $3,813 - but raising flower's taxable value slightly, adding about $97 in tax on 100 pounds of flower, the state's largest product category, MITechNews reported; the 24% rate itself is unchanged, and the Michigan Cannabis Industry Association's constitutional challenge to the tax remains pending, with a hearing now set for Jan. 13, 2027.",
+          "source": "MITechNews",
+          "url": "https://mitechnews.com/news/marijuana-business/michigan-cannabis-wholesale-tax-costs-to-fall-jan-1-for-most-products-but-not-flower/"
+        }
+      ],
+      "national": [
+        {
+          "text": "At least 10 states saw new marijuana and hemp laws take effect Jan. 1, 2027, The Marijuana Herald reported: Utah's Senate Bill 101 cut the state's special tax on cannabinoid products to 5.3% from 10% while extending that same tax to kratom products and requiring any retailer selling either cannabinoid or kratom products to hold a license, and Nevada's Senate Bill 41 now requires cannabis businesses to hold a separate Cannabis Tax Permit for every location that sells cannabis, with licensees that haven't resolved outstanding tax compliance issues facing automatic suspension of their state cannabis license.",
+          "source": "The Marijuana Herald",
+          "url": "https://themarijuanaherald.com/2027/01/new-cannabis-laws-and-regulations-now-in-effect-in-at-least-10-states/"
+        },
+        {
+          "text": "California's latest round of cannabis compliance requirements also took effect Jan. 1, 2027, including a rule requiring edible and beverage product labels to display the national Poison Help phone number, part of a set of testing, packaging, advertising and labeling changes from bills Gov. Gavin Newsom signed in 2026, cannabis law firm Harris Sliwoski reported; some of the same bills' other provisions phase in later in 2027 and 2028.",
+          "source": "Harris Sliwoski",
+          "url": "https://harris-sliwoski.com/cannalawblog/california-cannabis-laws-2027-compliance/"
+        },
+        {
+          "text": "South Carolina's Department of Public Health told Marijuana Moment in a report published Dec. 31 that it plans to issue a scheduling order early next week moving medical marijuana to match its federal Schedule III reclassification and to begin implementing a dormant 1980 patient-access law, after the state attorney general's office concluded the department has no discretion to refuse the change; the department had previously disputed a state senator's claim that it was already out of compliance with state law over the delay.",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/south-carolina-will-reschedule-medical-marijuana-next-week-and-move-to-implement-decades-old-patient-access-law-health-officials-tell-marijuana-moment"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "label": "Morning Brief",
